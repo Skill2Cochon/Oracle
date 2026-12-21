@@ -8,7 +8,7 @@
 *« Ce que votre vaisseau du XXXᵉ siècle aurait toujours dû savoir faire — sans sacrifier un seul FPS. »*
 
 <p>
-  <a href="https://github.com/Skill2Cochon/Oracle/releases/latest"><img src="https://img.shields.io/badge/Version-v1.0.5-E8AD42?style=for-the-badge" alt="Version v1.0.5" /></a>
+  <a href="https://github.com/Skill2Cochon/Oracle/releases/latest"><img src="https://img.shields.io/badge/Version-v1.0.6-E8AD42?style=for-the-badge" alt="Version v1.0.6" /></a>
   <img src="https://img.shields.io/badge/Windows-10%2F11%20x64-0078D6?style=for-the-badge&logo=windows&logoColor=white" alt="Windows 10/11 x64" />
   <img src="https://img.shields.io/badge/VRAM-0%20Mo-22C55E?style=for-the-badge" alt="0 Mo VRAM" />
   <img src="https://img.shields.io/badge/CPU-~0.4%25-3B82F6?style=for-the-badge" alt="~0,4 % CPU" />
@@ -16,7 +16,7 @@
 </p>
 
 <h3>
-  <a href="https://github.com/Skill2Cochon/Oracle/releases/latest"><strong>⬇ Télécharger Oracle v1.0.5</strong></a>
+  <a href="https://github.com/Skill2Cochon/Oracle/releases/latest"><strong>⬇ Télécharger Oracle v1.0.6</strong></a>
   &nbsp;·&nbsp;
   <a href="https://oracle-sibylla.vercel.app/"><strong>🌐 Site officiel</strong></a>
   &nbsp;·&nbsp;
@@ -36,10 +36,10 @@ Star Citizen demande déjà tout à votre machine. Là où la plupart des assist
 | **VRAM utilisée en jeu** | **0 Mo** | 0 Mo | 4 à 8 Go |
 | **Charge CPU au repos** | **~0,4 %** | ~1 à 3 % | 8 à 25 % |
 | **Empreinte RAM** | **~55 Mo privés** *(~94 Mo totaux)* | ~100 à 250 Mo | 1,5 à 6 Go |
-| **Poids de l'installateur** | **10,68 Mo** *(sans droits admin)* | ~15 à 50 Mo *(+ packs voix)* | 500 Mo à 9 Go |
+| **Poids de l'installateur** | **19,01 Mo** *(voix Sally & R2-TAC incluses · sans droits admin)* | ~15 à 50 Mo *(+ packs voix)* | 500 Mo à 9 Go |
 | **Conscience du jeu** | **Temps réel officiel, sans capture d'écran** | Aucune en natif *(voix seule)* | Lecture d'écran / OCR |
-| **Proactivité & Escouade** | **Oui — vol, survie & coordination d'équipe** | Non *(réactif uniquement, solo)* | Partiel / sans escouade |
-| **Mises à jour** | **Automatiques au lancement** *(0 désinstall)* | Manuelles | Manuelles |
+| **Proactivité & Escouade** | **Oui — vol, survie & coordination d'équipe (2 à 20+ joueurs)** | Non *(réactif uniquement, solo)* | Partiel / sans escouade |
+| **Mises à jour** | **Notification douce & install en 1 clic** *(0 désinstall)* | Manuelles | Manuelles |
 | **Conformité & Antivirus** | **0 injection · 0 macro auto · 0 menace** | Macros clavier | Risques de faux positifs |
 | **Tarif** | **Gratuit** *(privé Sibylla)* | Payant *(~10 $ + packs voix)* | Payant / abonnement |
 
@@ -62,13 +62,13 @@ Star Citizen demande déjà tout à votre machine. Là où la plupart des assist
 ## ✨ Ce qu'Oracle change dans votre quotidien
 
 ### 1. 🎙️ Pilotez sans jamais lâcher le manche
-Parlez naturellement en français : Oracle comprend vos intentions sans vous imposer de phrases rigides. C'est un compagnon vivant, discret quand tout roule et présent au bon moment pour vous éviter les oublis bêtes en vol ou à pied — tout en vous laissant réduire au silence en une phrase n'importe quelle alerte que vous jugez trop présente.
+Parlez naturellement en français : Oracle comprend vos intentions sans vous imposer de phrases rigides. Ses **voix Sally & R2-TAC sont incluses d'office**, avec des variantes vivantes anti-répétition, le réglage de la vitesse de parole (au curseur ou à la voix) et la possibilité de couper ou réactiver en une phrase n'importe quelle alerte que vous jugez trop présente.
 
 ### 2. 🛡️ Une escouade soudée en un clin d'œil
-Rejoignez vos alliés sans friction, repérez instantanément qui a besoin d'aide et gardez une lecture tactique claire sans surcharger votre pare-brise. En situation tendue, l'ambiance bascule d'un seul ordre en mode combat pour toute l'équipe, tout en respectant vos discussions vocales sur Discord.
+Rejoignez vos alliés sans friction grâce à l'auto-complétion des pseudos Sibylla et repérez instantanément qui a besoin d'aide via un overlay compact pensé pour les grands groupes (**2 à 20+ joueurs**). En situation tendue, l'ambiance bascule d'un seul ordre en mode combat pour toute l'équipe, tout en respectant vos discussions vocales sur Discord.
 
 ### 3. ⚡ Zéro compromis sur vos FPS
-Pensé dès le premier jour pour ne rien voler à Star Citizen : **0 Mo de VRAM**, une consommation presque nulle, une fenêtre unique propre, une installation sans droits administrateur et des mises à jour transparentes au lancement.
+Pensé dès le premier jour pour ne rien voler à Star Citizen : **0 Mo de VRAM**, une consommation presque nulle, une **fenêtre unique propre sans console ni pop-up de navigateur**, une installation sans droits administrateur et des mises à jour proposées proprement sans jamais être imposées.
 
 ### 4. ✅ Respect total du jeu & accès privé Sibylla
 Oracle fonctionne strictement dans les règles de Star Citizen — aucune injection, aucune macro automatique, vous restez seul maître de votre vaisseau. Chaque version est vérifiée **0 menace** sous Windows Defender. Le logiciel est **gratuit**, mais réservé aux membres autorisés par **Skill2Cochon (Sibylla)**.
@@ -77,20 +77,20 @@ Oracle fonctionne strictement dans les règles de Star Citizen — aucune inject
 
 ## 📦 Installation en 3 étapes
 
-1. **Demandez votre clé personnelle (`SIBYLLA-…`)** — Oracle est gratuit mais privé : demandez votre accès auprès de **Skill2Cochon (Sibylla)**.
-2. **Téléchargez et lancez l'installateur** — Récupérez **`Oracle-Setup-1.0.5.exe`** *(10,68 Mo)* dans les **[Releases officielles](https://github.com/Skill2Cochon/Oracle/releases/latest)**, acceptez la licence et entrez votre clé. Aucun droit administrateur requis.
-3. **Lancez Star Citizen et profitez** — Activez l'option de télémétrie officielle dans le jeu, choisissez votre micro : **Oracle est prêt**. Les futures mises à jour s'installent toutes seules au démarrage.
+1. **Demandez votre clé personnelle (SIBYLLA-…)** — Oracle est gratuit mais privé : demandez votre accès auprès de **Skill2Cochon (Sibylla)**.
+2. **Téléchargez et lancez l'installateur** — Récupérez **Oracle-Setup-1.0.6.exe** *(19,01 Mo — voix incluses)* dans les **[Releases officielles](https://github.com/Skill2Cochon/Oracle/releases/latest)**, acceptez la licence et entrez votre clé. Aucun droit administrateur requis.
+3. **Lancez Star Citizen et profitez** — Activez l'option de télémétrie officielle dans le jeu, choisissez votre micro : **Oracle est prêt**. Dès qu'une mise à jour sort, Oracle vous prévient discrètement et s'actualise en un clic.
 
-### Vérification d'intégrité (`SHA-256`)
+### Vérification d'intégrité (SHA-256)
 
-```powershell
-Get-FileHash .\Oracle-Setup-1.0.5.exe -Algorithm SHA256
-```
+`powershell
+Get-FileHash .\Oracle-Setup-1.0.6.exe -Algorithm SHA256
+`
 
 | Fichier officiel | Taille | Empreinte SHA-256 |
 | :--- | :---: | :--- |
-| **`Oracle-Setup-1.0.5.exe`** | `10,68 Mo` | `c20a8b2ab2f701be56ddffd1ad7fc329fcff5b191a303461d307e8e35614cf8a` |
-| **`Oracle-Payload-1.0.5.enc`** | `7,31 Mo` | `eb1c7183c1f6d8d53088c6d2dd69fd5e426160bf7c4aae7a178a2ccff2a6a846` |
+| **Oracle-Setup-1.0.6.exe** | 19,01 Mo | da4d7549f68716aa15bc3813ee50f694be291aea7b0a8dc9a88837da0002b626 |
+| **Oracle-Payload-1.0.6.enc** | 15,64 Mo | 2587953f74743b5c20f88c5bdfd51722a255d9f63a6b97ab542791a26cbaba93 |
 
 ---
 

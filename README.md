@@ -8,7 +8,7 @@
 *« Ce que votre vaisseau du XXXᵉ siècle aurait toujours dû savoir faire — sans sacrifier un seul FPS. »*
 
 <p>
-  <a href="https://github.com/Skill2Cochon/Oracle/releases/latest"><img src="https://img.shields.io/badge/Version-v1.0.4-E8AD42?style=for-the-badge" alt="Version v1.0.4" /></a>
+  <a href="https://github.com/Skill2Cochon/Oracle/releases/latest"><img src="https://img.shields.io/badge/Version-v1.0.5-E8AD42?style=for-the-badge" alt="Version v1.0.5" /></a>
   <img src="https://img.shields.io/badge/Windows-10%2F11%20x64-0078D6?style=for-the-badge&logo=windows&logoColor=white" alt="Windows 10/11 x64" />
   <img src="https://img.shields.io/badge/VRAM-0%20Mo-22C55E?style=for-the-badge" alt="0 Mo VRAM" />
   <img src="https://img.shields.io/badge/CPU-~0.4%25-3B82F6?style=for-the-badge" alt="~0,4 % CPU" />
@@ -17,7 +17,7 @@
 </p>
 
 <h3>
-  <a href="https://github.com/Skill2Cochon/Oracle/releases/latest"><strong>⬇ Télécharger Oracle v1.0.4</strong></a>
+  <a href="https://github.com/Skill2Cochon/Oracle/releases/latest"><strong>⬇ Télécharger Oracle v1.0.5</strong></a>
   &nbsp;·&nbsp;
   <a href="https://oracle-sibylla.vercel.app/"><strong>🌐 Site officiel</strong></a>
   &nbsp;·&nbsp;
@@ -37,7 +37,7 @@ Star Citizen demande déjà tout à votre CPU et à votre carte graphique. Là o
 | **VRAM utilisée en jeu** | **0 Mo** | 0 Mo | 4 à 8 Go |
 | **Charge CPU au repos** | **~0,4 %** | ~1 à 3 % | 8 à 25 % |
 | **Empreinte RAM** | **~55 Mo privés** *(~94 Mo totaux)* | ~100 à 250 Mo *(.NET + plugins)* | 1,5 à 6 Go |
-| **Poids de l'installateur** | **10,75 Mo** *(sans droits admin)* | ~15 à 50 Mo *(+ packs voix)* | 500 Mo à 9 Go |
+| **Poids de l'installateur** | **10,68 Mo** *(sans droits admin)* | ~15 à 50 Mo *(+ packs voix)* | 500 Mo à 9 Go |
 | **Source de données** | **API officielle CIG gRPC 20 Hz** + `Game.log` | Aucune en natif *(voix seule, sans télémétrie)* | OCR écran / capture vidéo |
 | **Proactivité & Escouade** | **GPWS, météo sol, survie, Pyro, boucliers & Escouade P2P** | Non *(réactif uniquement, solo)* | Partiel / sans Escouade P2P |
 | **Mises à jour** | **Automatiques au lancement** *(0 désinstall)* | Manuelles *(+ profils séparés)* | Manuelles |
@@ -112,19 +112,19 @@ Fini les crashs bêtes dans le noir, les sorties sans casque en atmosphère toxi
 ## 📦 Installation en 3 étapes
 
 1. **Demandez votre clé personnelle (`SIBYLLA-…`)** — Oracle est **gratuit mais strictement privé** : obtenez votre clé unique auprès de **Skill2Cochon (Sibylla)**.
-2. **Téléchargez et lancez l'installateur** — Récupérez **`Oracle-Setup-1.0.4.exe`** *(10,75 Mo)* depuis les **[Releases officielles](https://github.com/Skill2Cochon/Oracle/releases/latest)**, acceptez la licence privée, saisissez votre clé : l'installation s'effectue dans `%LOCALAPPDATA%\Programs\Oracle` **sans droits administrateur**.
+2. **Téléchargez et lancez l'installateur** — Récupérez **`Oracle-Setup-1.0.5.exe`** *(10,68 Mo)* depuis les **[Releases officielles](https://github.com/Skill2Cochon/Oracle/releases/latest)**, acceptez la licence privée, saisissez votre clé : l'installation s'effectue dans `%LOCALAPPDATA%\Programs\Oracle` **sans droits administrateur** et s'ouvre en **fenêtre unique sans console CMD**.
 3. **Activez la télémétrie Star Citizen** — Activez la télémétrie officielle dans les options du jeu (`127.0.0.1:2942`), choisissez votre micro et votre bouton Push-to-Talk : **Oracle est prêt**. Toutes les futures mises à jour s'installent **automatiquement au démarrage**.
 
 ### Vérification d'intégrité (`SHA-256`)
 
 ```powershell
-Get-FileHash .\Oracle-Setup-1.0.4.exe -Algorithm SHA256
+Get-FileHash .\Oracle-Setup-1.0.5.exe -Algorithm SHA256
 ```
 
 | Fichier officiel | Taille | Empreinte SHA-256 |
 | :--- | :---: | :--- |
-| **`Oracle-Setup-1.0.4.exe`** | `10,75 Mo` | `28ccdd5b0071889e65a3086e59e61d20892aac1e6fd18422d7c6547126de4bbb` |
-| **`Oracle-Payload-1.0.4.enc`** | `7,39 Mo` | `8c01929e83c575be55228c3837eb3addeea6157c4d1d28d35de5510c12fa4df6` |
+| **`Oracle-Setup-1.0.5.exe`** | `10,68 Mo` | `c20a8b2ab2f701be56ddffd1ad7fc329fcff5b191a303461d307e8e35614cf8a` |
+| **`Oracle-Payload-1.0.5.enc`** | `7,31 Mo` | `eb1c7183c1f6d8d53088c6d2dd69fd5e426160bf7c4aae7a178a2ccff2a6a846` |
 
 ---
 

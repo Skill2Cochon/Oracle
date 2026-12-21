@@ -1,104 +1,60 @@
 <div align="center">
 
-<img src="assets/oracle-banner.jpg" alt="Oracle (by Sibylla) — Le successeur autonome de Sally 5.0, sans VoiceAttack" width="100%" />
+# Oracle *(by Sibylla)*
 
-# ORACLE *(by Sibylla)*
+**Le successeur autonome de Sally 5.0 — sans VoiceAttack, 100 % gratuit.**
 
-### **Oracle *(by Sibylla)* — Le successeur autonome de Sally 5.0, sans VoiceAttack**
+[![Dernière release](https://img.shields.io/github/v/release/Skill2Cochon/Oracle?label=Release&color=E8AD42)](https://github.com/Skill2Cochon/Oracle/releases/latest)
+[![VRAM](https://img.shields.io/badge/VRAM-0%20Mo-22C55E)](https://oracle-sibylla.vercel.app/)
+[![Prix](https://img.shields.io/badge/Prix-Gratuit%20(0%20%E2%82%AC)-38BDF8)](https://github.com/Skill2Cochon/Oracle/releases/latest)
 
-**Vous connaissiez Sally sur VoiceAttack ? Voici Oracle : Sally 5.0 + R2-TAC intégrés en natif, 100 % gratuit *(plus besoin d'acheter VoiceAttack à 10 €)* — tout est déjà pré-paramétré *(touches, audio, réglages)*, personnalisable directement à la voix, avec overlay d'escouade temps réel.**
-
-<p>
-  <a href="https://github.com/Skill2Cochon/Oracle/releases/latest"><img src="https://img.shields.io/badge/Version-v1.0.7-E8AD42?style=for-the-badge" alt="Version v1.0.7" /></a>
-  <img src="https://img.shields.io/badge/VoiceAttack-Non%20requis%20(0%20%E2%82%AC)-22C55E?style=for-the-badge" alt="Sans VoiceAttack" />
-  <img src="https://img.shields.io/badge/VRAM-0%20Mo-22C55E?style=for-the-badge" alt="0 Mo VRAM" />
-  <img src="https://img.shields.io/badge/CPU-~0.4%25-3B82F6?style=for-the-badge" alt="~0,4 % CPU" />
-  <img src="https://img.shields.io/badge/Defender-0%20Menace-22C55E?style=for-the-badge&logo=microsoftdefender&logoColor=white" alt="Windows Defender 0 menace" />
-</p>
-
-<h3>
-  <a href="https://github.com/Skill2Cochon/Oracle/releases/latest"><strong>⬇ Télécharger Oracle v1.0.7</strong></a>
-  &nbsp;·&nbsp;
-  <a href="https://oracle-sibylla.vercel.app/"><strong>🌐 Site officiel</strong></a>
-  &nbsp;·&nbsp;
-  <a href="#installation-en-3-etapes"><strong>🔑 Guide d'installation</strong></a>
-</h3>
+[Télécharger Oracle v1.0.8](https://github.com/Skill2Cochon/Oracle/releases/tag/v1.0.8) · [Site officiel](https://oracle-sibylla.vercel.app/)
 
 </div>
 
 ---
 
-## ⚡ Pourquoi passer de Sally sur VoiceAttack à Oracle ?
+## Pourquoi Oracle ?
 
-L'objectif d'**Oracle** est simple : **vous libérer complètement de l'achat et de la configuration de VoiceAttack (10 €)** tout en conservant le compagnon que vous connaissez et aimez déjà. **Oracle** est l'ordinateur de bord Sibylla qui héberge **Sally 5.0**, **R2-TAC** *(et demain d'autres voix)* — prêt à décoller en 2 minutes.
+Vous connaissiez **Sally 5.0** sur VoiceAttack ? **Oracle** regroupe Sally et R2 dans une seule application autonome, pré-configurée et personnalisable à la voix — **sans acheter VoiceAttack (10 €)** et **sans réglage complexe**.
 
-| Critère | **Oracle *(by Sibylla)*** | VoiceAttack | Autres outils d'assistance |
+| Critère | **Oracle (by Sibylla)** | VoiceAttack | Autres outils d'assistant |
 | :--- | :---: | :---: | :---: |
-| **Tarif** | **Gratuit** *(privé Sibylla)* | **Payant (~10 € + packs voix)** | Payant / abonnement |
-| **Prêt à l'emploi** | **Oui — touches, audio & réglages pré-configurés** | Profil & packs à configurer | Installation complexe |
-| **Réglages modifiables à la voix** | **Oui** *(alertes, vitesse, overlay, modes)* | Non en natif | Limité |
-| **VRAM utilisée en jeu** | **0 Mo** | 0 Mo | 4 à 8 Go |
-| **Charge CPU au repos** | **~0,4 %** | ~1 à 3 % | 8 à 25 % |
-| **Empreinte RAM** | **~55 Mo privés** *(~94 Mo totaux)* | ~100 à 250 Mo | 1,5 à 6 Go |
-| **Poids de l'installateur** | **19,06 Mo** *(Sally 5.0 & R2-TAC incluses · sans admin)* | ~15 à 50 Mo *(+ packs voix)* | 500 Mo à 9 Go |
-| **Conscience du jeu & Escouade** | **Temps réel officiel · Escouade 2 à 20+ joueurs** | Aucune en natif *(voix seule, solo)* | Lecture d'écran / OCR |
-| **Mises à jour** | **Notification douce & install en 1 clic** | Manuelles | Manuelles |
-| **Conformité & Antivirus** | **0 injection · 0 macro auto · 0 menace** | Macros clavier | Risques de faux positifs |
+| **Prix** | **0 € (Gratuit)** | ~10 € (payant) | Souvent payant / abonnement |
+| **VRAM utilisée en jeu** | **0 Mo** | Faible | 4 à 8 Go |
+| **Empreinte installateur** | **~19 Mo** (sans droits admin) | Léger + profils manuels | 500 Mo à 9 Go |
+| **Configuration initiale** | **Prêt à l'emploi** (touches, voix, alertes) | Paramétrage manuel | Variable |
+| **Réglages à la voix** | **Oui** (alertes, vitesse, mode) | Limité | Rare |
+| **Overlay & Multi-écrans** | **Inclus** (Mono, fenêtre Escouade, Tablette LAN) | Non inclus | Lourd / OCR |
+| **Mises à jour** | **Automatiques** au lancement | Manuelles | Manuelles |
+| **Conformité CIG & AV** | **0 macro auto · 0 injection · 0 menace Defender** | Dépend des profils | Risques de faux positifs |
 
 ---
 
-## 🖥️ Aperçu en jeu
+## Ce qu'apporte Oracle v1.0.8
 
-| Tableau de bord & contrôle vocal | Réglages & confort de vol |
-| :---: | :---: |
-| <img src="assets/01_accueil.png" alt="Interface principale Oracle — Journal en direct" width="100%" /> | <img src="assets/02_options_proactif.png" alt="Réglages des alertes et du confort en vol" width="100%" /> |
-| *Un poste de commande épuré pour piloter avec Sally 5.0 sans jamais perdre le fil.* | *Activez ou coupez librement chaque rappel — à la souris ou directement à la voix.* |
-
-| Escouade & vie de corporation | Diagnostic matériel sans risque |
-| :---: | :---: |
-| <img src="assets/03_options_discord_p2p.png" alt="Escouade et intégration corporation Sibylla" width="100%" /> | <img src="assets/04_optimiseur_sc.png" alt="Diagnostic et optimisation Star Citizen sécurisée" width="100%" /> |
-| *Une équipe toujours alignée, avec rôles visuels par icônes, du briefing à l'extraction.* | *Un coup de pouce rapide sur vos réglages, avec sauvegarde et retour arrière immédiat.* |
-
----
-
-## ✨ Ce qu'Oracle change dans votre quotidien
-
-### 1. 🎙️ Sally 5.0 + R2-TAC sans VoiceAttack, déjà prêts à voler
-Plus besoin de dépenser **10 €** dans VoiceAttack ni de passer une soirée à brancher des touches, des dossiers audio et des réglages. **Tout est déjà pré-paramétré** : voix **Sally 5.0** et bips tactiques **R2-TAC** inclus d'office, minuteurs copilote, rapports vocaux *(solde, contrat, session, santé serveur, contacts, statut)* et mémoire contextuelle par vaisseau.
-
-### 2. 🛠️ Personnalisez vos réglages directement à la voix
-Coupez ou réactivez n'importe quelle alerte que vous trouvez trop présente, accélérez ou ralentissez la voix de Sally, basculez entre les modes *Sally / R2 / Silencieux* ou *Détente / Tactique*, et verrouillez ou masquez votre overlay — **le tout en une phrase**, sans quitter le manche.
-
-### 3. 🛡️ Une escouade soudée en un clin d'œil (2 à 20+ joueurs)
-Auto-complétion des pseudos Sibylla, **sélecteur visuel des 7 icônes de rôle** *(Pilote, Infanterie, Médecin, Ingénieur, Gunner, Opérateur, Transporteur)*, tri par urgence et bascule en mode combat coordonnée — tout en respectant vos discussions vocales sur Discord.
-
-### 4. ⚡ Zéro compromis sur vos FPS & accès privé Sibylla
-**0 Mo de VRAM**, **~0,4 % CPU**, fenêtre unique propre sans console ni pop-up parasite, **0 menace Windows Defender**, aucune injection ni macro automatique. **Gratuit**, mais réservé aux membres autorisés par **Skill2Cochon (Sibylla)**.
+- **Nouvelle console « Split-HUD »** : claire et lisible en un clin d'œil, **64 silhouettes de vaisseaux**, oscilloscope vocal bicolore temps réel.
+- **Trois modes d'affichage adaptés à votre bureau** :
+  - **Mono-écran** : overlay compact en lames biseautées 45° au-dessus du jeu.
+  - **Multi-écrans** : fenêtre **Escouade** détachée à placer où vous voulez.
+  - **Tablette LAN** : tableau de bord tactile accessible via **QR code** local.
+- **Suivi d'escouade & alertes intelligentes** : rôles visuels (7 icônes), voyants vitaux progressifs, mise en évidence douce des joueurs à terre, mode **Alerte Rouge / Mode Veille** respectant le contrôle total du pilote.
+- **Détection automatique Star Citizen multi-disques** : retrouve automatiquement le jeu quel que soit le lecteur ou le dossier personnalisé, sans redémarrer.
+- **Sécurité vérifiée** : archive chiffrée, zéro collecte personnelle, **0 menace détectée par Windows Defender**.
 
 ---
 
-## 📦 Installation en 3 étapes
+## Installation & mise à jour
 
-1. **Demandez votre clé personnelle (`SIBYLLA-…`)** — Oracle est gratuit mais privé : demandez votre accès auprès de **Skill2Cochon (Sibylla)**.
-2. **Téléchargez et lancez l'installateur** — Récupérez **`Oracle-Setup-1.0.7.exe`** *(19,06 Mo — Sally 5.0 & R2-TAC incluses)* dans les **[Releases officielles](https://github.com/Skill2Cochon/Oracle/releases/latest)**, acceptez la licence et entrez votre clé. Aucun droit administrateur requis.
-3. **Lancez Star Citizen et profitez** — Activez l'option de télémétrie officielle dans le jeu, choisissez votre micro : **Sally 5.0 est prête**. Dès qu'une mise à jour sort, Oracle vous prévient discrètement et s'actualise en un clic.
+1. Téléchargez **`Oracle-Setup-1.0.8.exe`** depuis la [dernière release](https://github.com/Skill2Cochon/Oracle/releases/tag/v1.0.8).
+2. Lancez l'installateur (aucun droit administrateur requis) et activez votre clé Sibylla.
+3. Les mises à jour suivantes sont signalées automatiquement au lancement — vos réglages sont intégralement conservés.
 
-### Vérification d'intégrité (`SHA-256`)
-
-```powershell
-Get-FileHash .\Oracle-Setup-1.0.7.exe -Algorithm SHA256
-```
-
-| Fichier officiel | Taille | Empreinte SHA-256 |
-| :--- | :---: | :--- |
-| **`Oracle-Setup-1.0.7.exe`** | `19,06 Mo` | `b9164e4fc0ee3a75a9d86998cb9f544bbab413bbd555cbe65ce6c2eea75385c7` |
-| **`Oracle-Payload-1.0.7.enc`** | `15,69 Mo` | `576eaf43521f3993ae8803bbc53f1ec9b026e8b7abbe723662fdc6f63e1c12c9` |
+*(Vérification d'intégrité disponible dans `SHA256SUMS.txt` sur chaque release.)*
 
 ---
 
-## 📜 Licence & Indépendance
+## Crédits & licence
 
-Oracle *(by Sibylla)* est un logiciel **gratuit mais strictement privé** (*© 2026 Skill2Cochon / Corporation Sibylla — Tous droits réservés*).  
-Toute copie, partage de clé, redistribution, ingénierie inverse ou exploitation commerciale est strictement interdite — voir [LICENSE.md](LICENSE.md).
-
-*Oracle est un outil communautaire indépendant. Il n'est ni affilié, ni approuvé, ni sponsorisé par Cloud Imperium Games (CIG) ou Roberts Space Industries (RSI). Star Citizen est une marque déposée de Cloud Imperium Rights LLC.*
+Outil communautaire gratuit développé pour la corporation **Sibylla** par **Skill2Cochon**.  
+**Zéro affiliation** avec Cloud Imperium Games — lecture strictement passive, aucune automatisation interdite en jeu.

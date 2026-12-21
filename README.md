@@ -79,20 +79,20 @@ Auto-complétion des pseudos Sibylla, **sélecteur visuel des 7 icônes de rôle
 
 ## 📦 Installation en 3 étapes
 
-1. **Demandez votre clé personnelle (SIBYLLA-…)** — Oracle est gratuit mais privé : demandez votre accès auprès de **Skill2Cochon (Sibylla)**.
-2. **Téléchargez et lancez l'installateur** — Récupérez **Oracle-Setup-1.0.7.exe** *(19,06 Mo — Sally 5.0 & R2-TAC incluses)* dans les **[Releases officielles](https://github.com/Skill2Cochon/Oracle/releases/latest)**, acceptez la licence et entrez votre clé. Aucun droit administrateur requis.
+1. **Demandez votre clé personnelle (`SIBYLLA-…`)** — Oracle est gratuit mais privé : demandez votre accès auprès de **Skill2Cochon (Sibylla)**.
+2. **Téléchargez et lancez l'installateur** — Récupérez **`Oracle-Setup-1.0.7.exe`** *(19,06 Mo — Sally 5.0 & R2-TAC incluses)* dans les **[Releases officielles](https://github.com/Skill2Cochon/Oracle/releases/latest)**, acceptez la licence et entrez votre clé. Aucun droit administrateur requis.
 3. **Lancez Star Citizen et profitez** — Activez l'option de télémétrie officielle dans le jeu, choisissez votre micro : **Sally 5.0 est prête**. Dès qu'une mise à jour sort, Oracle vous prévient discrètement et s'actualise en un clic.
 
-### Vérification d'intégrité (SHA-256)
+### Vérification d'intégrité (`SHA-256`)
 
-`powershell
+```powershell
 Get-FileHash .\Oracle-Setup-1.0.7.exe -Algorithm SHA256
-`
+```
 
 | Fichier officiel | Taille | Empreinte SHA-256 |
 | :--- | :---: | :--- |
-| **Oracle-Setup-1.0.7.exe** | 19,06 Mo | 9164e4fc0ee3a75a9d86998cb9f544bbab413bbd555cbe65ce6c2eea75385c7 |
-| **Oracle-Payload-1.0.7.enc** | 15,69 Mo | 576eaf43521f3993ae8803bbc53f1ec9b026e8b7abbe723662fdc6f63e1c12c9 |
+| **`Oracle-Setup-1.0.7.exe`** | `19,06 Mo` | `b9164e4fc0ee3a75a9d86998cb9f544bbab413bbd555cbe65ce6c2eea75385c7` |
+| **`Oracle-Payload-1.0.7.enc`** | `15,69 Mo` | `576eaf43521f3993ae8803bbc53f1ec9b026e8b7abbe723662fdc6f63e1c12c9` |
 
 ---
 

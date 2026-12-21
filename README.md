@@ -1,60 +1,55 @@
-<div align="center">
+# Oracle (by Sibylla)
 
-# Oracle *(by Sibylla)*
+**Le copilote autonome de la corporation Sibylla pour Star Citizen — gratuit, sans VoiceAttack, ultra-léger.**
 
-**Le successeur autonome de Sally 5.0 — sans VoiceAttack, 100 % gratuit.**
-
-[![Dernière release](https://img.shields.io/github/v/release/Skill2Cochon/Oracle?label=Release&color=E8AD42)](https://github.com/Skill2Cochon/Oracle/releases/latest)
-[![VRAM](https://img.shields.io/badge/VRAM-0%20Mo-22C55E)](https://oracle-sibylla.vercel.app/)
-[![Prix](https://img.shields.io/badge/Prix-Gratuit%20(0%20%E2%82%AC)-38BDF8)](https://github.com/Skill2Cochon/Oracle/releases/latest)
-
-[Télécharger Oracle v1.0.8](https://github.com/Skill2Cochon/Oracle/releases/tag/v1.0.8) · [Site officiel](https://oracle-sibylla.vercel.app/)
-
-</div>
+Vous connaissiez **Sally 5.0** sur VoiceAttack ? **Oracle** en est le successeur natif : **Sally 5.0** et **R2-TAC** intégrés directement dans une seule application Windows, déjà pré-configurée (touches, audio, alertes, escouade) et pilotable à la voix — sans acheter VoiceAttack ni sacrifier vos performances en jeu.
 
 ---
 
-## Pourquoi Oracle ?
+## Dernière version : `v1.0.9`
 
-Vous connaissiez **Sally 5.0** sur VoiceAttack ? **Oracle** regroupe Sally et R2 dans une seule application autonome, pré-configurée et personnalisable à la voix — **sans acheter VoiceAttack (10 €)** et **sans réglage complexe**.
+- **Téléchargement officiel** : [Oracle-Setup-1.0.9.exe](https://github.com/Skill2Cochon/Oracle/releases/tag/v1.0.9) (`21,75 Mo`, sans droits administrateur)
+- **Mises à jour automatiques** : Oracle vous prévient directement au lancement dès qu'une nouvelle version est disponible — plus besoin de désinstaller.
+- **Nouveautés v1.0.9** :
+  - **54 hologrammes CAD vaisseaux** (64 appareils du Codex couverts) au centre du radar boucliers 4 faces.
+  - **Vue Sortie EVA / À pied refondue** : silhouette pilote EVA entourée de 4 arcs tactiques (HP, O₂, Eau, Faim).
+  - **Vue Menu / Veille épurée** : écran de veille sobre sans fausses jauges à 100 %.
+  - **Overlay d'escouade Concept 1 AAA** : icônes de rôle pleine hauteur, jauges 5 segments, contraste élevé sur tout fond de jeu, état déconnecté lisible.
+  - **Alertes affinées** : suppression des fausses alertes boucliers au démarrage / mode NAV et retrait de l'alerte sous-système gravité artificielle non exploitée en jeu.
 
-| Critère | **Oracle (by Sibylla)** | VoiceAttack | Autres outils d'assistant |
-| :--- | :---: | :---: | :---: |
-| **Prix** | **0 € (Gratuit)** | ~10 € (payant) | Souvent payant / abonnement |
+---
+
+## Oracle face aux autres outils
+
+| Critère | Oracle (by Sibylla) | VoiceAttack | Les autres outils d'assistant |
+| :--- | :--- | :--- | :--- |
+| **Prix** | **Gratuit (Sibylla)** | ~10 € (hors packs vocaux) | Variable / abonnements |
 | **VRAM utilisée en jeu** | **0 Mo** | Faible | 4 à 8 Go |
-| **Empreinte installateur** | **~19 Mo** (sans droits admin) | Léger + profils manuels | 500 Mo à 9 Go |
-| **Configuration initiale** | **Prêt à l'emploi** (touches, voix, alertes) | Paramétrage manuel | Variable |
-| **Réglages à la voix** | **Oui** (alertes, vitesse, mode) | Limité | Rare |
-| **Overlay & Multi-écrans** | **Inclus** (Mono, fenêtre Escouade, Tablette LAN) | Non inclus | Lourd / OCR |
-| **Mises à jour** | **Automatiques** au lancement | Manuelles | Manuelles |
-| **Conformité CIG & AV** | **0 macro auto · 0 injection · 0 menace Defender** | Dépend des profils | Risques de faux positifs |
+| **Charge CPU au repos** | **~0,4 %** | Faible | 8 à 25 % |
+| **Empreinte RAM** | **~55 Mo privés** | ~100 Mo | 1,5 à 6 Go |
+| **Poids de l'installateur** | **21,75 Mo** | Variable + packs | 500 Mo à 9 Go |
+| **Configuration** | **Clé en main + vocale** | Manuelle complexe | Manuelle / cloud |
+| **Mises à jour** | **Automatiques** | Manuelles | Manuelles |
+| **Conformité CIG & AV** | **0 macro auto · 0 injection · 0 menace Defender** | Selon profils | Risques de faux positifs |
 
 ---
 
-## Ce qu'apporte Oracle v1.0.8
+## Ce qu'Oracle apporte à votre équipage
 
-- **Nouvelle console « Split-HUD »** : claire et lisible en un clin d'œil, **64 silhouettes de vaisseaux**, oscilloscope vocal bicolore temps réel.
-- **Trois modes d'affichage adaptés à votre bureau** :
-  - **Mono-écran** : overlay compact en lames biseautées 45° au-dessus du jeu.
-  - **Multi-écrans** : fenêtre **Escouade** détachée à placer où vous voulez.
-  - **Tablette LAN** : tableau de bord tactile accessible via **QR code** local.
-- **Suivi d'escouade & alertes intelligentes** : rôles visuels (7 icônes), voyants vitaux progressifs, mise en évidence douce des joueurs à terre, mode **Alerte Rouge / Mode Veille** respectant le contrôle total du pilote.
-- **Détection automatique Star Citizen multi-disques** : retrouve automatiquement le jeu quel que soit le lecteur ou le dossier personnalisé, sans redémarrer.
-- **Sécurité vérifiée** : archive chiffrée, zéro collecte personnelle, **0 menace détectée par Windows Defender**.
+- **Sally 5.0 & R2-TAC natifs** : voix expressives à variantes dynamiques, réglages modifiables à la voix, mode veille / mode combat.
+- **Télémétrie temps réel & alertes intelligentes** : détection universelle de Star Citizen, rappels de train d'atterrissage, surveillance des déséquilibres de boucliers (> 50 %), alertes météo/survie et zone dangereuse Pyro.
+- **Vision d'escouade & Commandant** : partage de statut en direct, carnet d'amis avec auto-complétion, transfert de lead, overlay flottant verrouillable, fenêtre détachée **Multi-écrans** et console **Tablette LAN**.
+- **Site officiel** : https://oracle-sibylla.vercel.app/
 
 ---
 
-## Installation & mise à jour
+## Intégrité & sécurité
 
-1. Téléchargez **`Oracle-Setup-1.0.8.exe`** depuis la [dernière release](https://github.com/Skill2Cochon/Oracle/releases/tag/v1.0.8).
-2. Lancez l'installateur (aucun droit administrateur requis) et activez votre clé Sibylla.
-3. Les mises à jour suivantes sont signalées automatiquement au lancement — vos réglages sont intégralement conservés.
-
-*(Vérification d'intégrité disponible dans `SHA256SUMS.txt` sur chaque release.)*
+- Chaque release est chiffrée (**AES-256-GCM**) et liée à votre poste par certificat personnel délivré par Sibylla.
+- **SHA-256 `Oracle-Setup-1.0.9.exe`** : `7f4c05ea2995a08c2c911a6e027f0b23dae6e6bec6a56073dbb19f6e12171014`
+- **SHA-256 `Oracle-Payload-1.0.9.enc`** : `32f66e29a58728f841696c5d921a542b603e28df0d27ce58efdded58956463a1`
+- Scan **Windows Defender (`MpCmdRun.exe`)** : **0 menace détectée**.
 
 ---
 
-## Crédits & licence
-
-Outil communautaire gratuit développé pour la corporation **Sibylla** par **Skill2Cochon**.  
-**Zéro affiliation** avec Cloud Imperium Games — lecture strictement passive, aucune automatisation interdite en jeu.
+*Oracle (by Sibylla) — outil communautaire privé développé par **Skill2Cochon** pour la corporation Sibylla. Aucun code source public.*

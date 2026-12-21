@@ -8,7 +8,7 @@
 *« Ce que votre vaisseau du XXXᵉ siècle aurait toujours dû savoir faire — sans sacrifier un seul FPS. »*
 
 <p>
-  <a href="https://github.com/Skill2Cochon/Oracle/releases/latest"><img src="https://img.shields.io/badge/Version-v1.0.2-E8AD42?style=for-the-badge" alt="Version v1.0.2" /></a>
+  <a href="https://github.com/Skill2Cochon/Oracle/releases/latest"><img src="https://img.shields.io/badge/Version-v1.0.3-E8AD42?style=for-the-badge" alt="Version v1.0.3" /></a>
   <img src="https://img.shields.io/badge/Windows-10%2F11%20x64-0078D6?style=for-the-badge&logo=windows&logoColor=white" alt="Windows 10/11 x64" />
   <img src="https://img.shields.io/badge/VRAM-0%20Mo-22C55E?style=for-the-badge" alt="0 Mo VRAM" />
   <img src="https://img.shields.io/badge/CPU-~0.4%25-3B82F6?style=for-the-badge" alt="~0,4 % CPU" />
@@ -17,7 +17,7 @@
 </p>
 
 <h3>
-  <a href="https://github.com/Skill2Cochon/Oracle/releases/latest"><strong>⬇ Télécharger Oracle v1.0.2</strong></a>
+  <a href="https://github.com/Skill2Cochon/Oracle/releases/latest"><strong>⬇ Télécharger Oracle v1.0.3</strong></a>
   &nbsp;·&nbsp;
   <a href="https://oracle-sibylla.vercel.app/"><strong>🌐 Site officiel</strong></a>
   &nbsp;·&nbsp;
@@ -37,7 +37,7 @@ Star Citizen demande déjà tout à votre CPU et à votre carte graphique. Là o
 | **VRAM utilisée en jeu** | **0 Mo** | 4 à 8 Go |
 | **Charge CPU au repos** | **~0,4 %** | 8 à 25 % |
 | **Empreinte RAM** | **~55 Mo privés** *(~94 Mo totaux)* | 1,5 à 6 Go |
-| **Poids de l'installateur** | **10,71 Mo** *(sans droits admin)* | 500 Mo à 9 Go |
+| **Poids de l'installateur** | **10,74 Mo** *(sans droits admin)* | 500 Mo à 9 Go |
 | **Source de données** | **API officielle CIG gRPC 20 Hz** + `Game.log` | OCR écran / capture vidéo |
 | **Mises à jour** | **Automatiques au lancement** *(0 désinstall)* | Manuelles |
 | **Conformité CIG & AV** | **0 macro auto · 0 injection · 0 menace Defender** | Risques de faux positifs |
@@ -66,8 +66,10 @@ Fini les crashs bêtes dans le noir, les sorties sans casque en atmosphère toxi
 - **Anti-collision sol dynamique (GPWS)** — Calcule en continu votre temps avant impact *(altitude radar + vitesse verticale filtrée)* avec marge réglable de **5 à 15 s** *(défaut : 10 s)*.
 - **Météo sol brut à l'atterrissage** — Respirabilité *(rappel casque)*, température extérieure, recommandation tenue *grand froid* (`< -30 °C`) ou *haute chaleur* (`> 50 °C`), radiations et gravité. *Silencieux en station / zone safe.*
 - **Checklist Pré-Vol automatique** — Dès la prise de commandes, contrôle les **leurres vides** (`Decoy`/`Noise`), le **Quantum Fuel < 50 %**, l'**Hydrogène < 25 %** et la **coque < 95 %**.
-- **Approche basse (train & phares)** — Rappel discret sous votre altitude cible *(défaut : 100 m)* + alerte phares de nuit.
-- **Boucliers directionnels** — Détecte tout écart de dégâts `≥ 20 %` *(réglable `5–50 %`)* entre les faces et signale immédiatement la face exposée.
+- **Rappels train (sortie & rentrée) & phares** — Alerte visuelle et vocale en approche si le train est rentré (ou phares éteints) **et** après décollage si le train reste sorti. **100 % conforme CIG** : zéro action autonome, vous restez seul maître des commandes.
+- **Déséquilibre boucliers (`> 50 %`)** — Alerte visuelle et vocale si l'écart entre la face la plus faible et la plus haute dépasse **50 %** *(réglable `10–85 %`)*. Si vos boucliers descendent de façon homogène (`≤ 50 %`), Oracle vous laisse tranquille.
+- **Pyro Alerte Max / Code Rouge** — Tout le système **Pyro** *(y compris Ruin Station, Checkmate, Orbituary et leurs hangars)* est classé zone dangereuse et verrouille automatiquement le mode combat **R2**.
+- **Géoposition dynamique vocale** — Demandez *« Où suis-je ? »*, *« Où est-ce que je suis ? »* ou *« Où sommes-nous ? »* : Oracle vous annonce en direct votre lieu, hiérarchie stellaire, statut sécurité/Pyro, vaisseau/état, transit Quantum, altitude radar, cap cardinal et météo locale.
 - **VTOL gravité lourde** — Alerte au-dessus de `1,2 G` réservée aux **vaisseaux lourds / cargo / industriels / capitaux** *(chasseurs légers exclus)*.
 - **Sentinelle survie interne** — Alerte immédiate si `support-vie`, `refroidissement` ou `gravité artificielle` tombe hors ligne `≥ 3 s` en vol.
 - **Chrono thermique & radiations** — Suit la dérive réelle de température corporelle (`°C/min`) et les radiations pour vous prévenir **avant** hypothermie, coup de chaleur ou dose létale.
@@ -78,7 +80,7 @@ Fini les crashs bêtes dans le noir, les sorties sans casque en atmosphère toxi
 - **Push-to-Talk zéro bruit parasite** — Silence numérique pur hors appui micro : **Discord, votre clavier et le bruit de la pièce ne polluent jamais la reconnaissance**. Fin de parole rapide *(400 ms)* et fenêtre de grâce généreuse *(1,8 à 2,6 s)*.
 - **Reconnaissance phonétique française ajustée** — *« Sally »* compris sans faux match sur *« salue »*, normalisation automatique des traits d'union (`raconte-moi` = `raconte moi`), option **Groq Whisper** intégrée pour un STT neuronal ultra-libre.
 - **Zéro silence trompeur** — Pastille temps réel **`Parole captée…`** / **`Reçu`** / **`Filtré`** en pied de fenêtre, onglet **`Filtré (N)`** et bouton **`Masquer filtrés`** *(actif par défaut)* pour garder le journal `Tout` parfaitement épuré.
-- **Mode Combat R2D2 automatique** — Bascule en bips tactiques dès le premier engagement et coupe le bavardage.
+- **Mode Combat R2D2 automatique & Code Rouge Escouade (Leader)** — Bascule en bips tactiques dès le premier engagement ou à l'entrée dans **Pyro**. Le **Leader** peut dire *« Alerte rouge »*, *« Alerte max »*, *« Code rouge »* ou *« Mode combat »* pour déclencher l'alerte et passer l'Oracle de **toute l'équipe** en mode combat instantanément *(et « Code vert » / « Fin de combat » pour lever l'alerte)*.
 - **Mode Multicrew (Discord)** — Coupe automatiquement les dialogues et Wikipédia dès que vous jouez en vocal à `≥ 2` humains *(bots musicaux ignorés)*, tout en gardant **les alertes vitales** *(intrus à bord, oubli hangar, tirs entrants, survie)*.
 
 ### 3. 🛡️ Escouade P2P directe & Overlay 0 Mo VRAM
@@ -108,19 +110,19 @@ Fini les crashs bêtes dans le noir, les sorties sans casque en atmosphère toxi
 ## 📦 Installation en 3 étapes
 
 1. **Demandez votre clé personnelle (`SIBYLLA-…`)** — Oracle est **gratuit mais strictement privé** : obtenez votre clé unique auprès de **Skill2Cochon (Sibylla)**.
-2. **Téléchargez et lancez l'installateur** — Récupérez **`Oracle-Setup-1.0.2.exe`** *(10,71 Mo)* depuis les **[Releases officielles](https://github.com/Skill2Cochon/Oracle/releases/latest)**, acceptez la licence privée, saisissez votre clé : l'installation s'effectue dans `%LOCALAPPDATA%\Programs\Oracle` **sans droits administrateur**.
+2. **Téléchargez et lancez l'installateur** — Récupérez **`Oracle-Setup-1.0.3.exe`** *(10,74 Mo)* depuis les **[Releases officielles](https://github.com/Skill2Cochon/Oracle/releases/latest)**, acceptez la licence privée, saisissez votre clé : l'installation s'effectue dans `%LOCALAPPDATA%\Programs\Oracle` **sans droits administrateur**.
 3. **Activez la télémétrie Star Citizen** — Activez la télémétrie officielle dans les options du jeu (`127.0.0.1:2942`), choisissez votre micro et votre bouton Push-to-Talk : **Oracle est prêt**. Toutes les futures mises à jour s'installent **automatiquement au démarrage**.
 
 ### Vérification d'intégrité (`SHA-256`)
 
 ```powershell
-Get-FileHash .\Oracle-Setup-1.0.2.exe -Algorithm SHA256
+Get-FileHash .\Oracle-Setup-1.0.3.exe -Algorithm SHA256
 ```
 
 | Fichier officiel | Taille | Empreinte SHA-256 |
 | :--- | :---: | :--- |
-| **`Oracle-Setup-1.0.2.exe`** | `10,71 Mo` | `aa442b76a25d1c60a99733888d978f412b4ec6734fd75e4fa5aa5ce599` |
-| **`Oracle-Payload-1.0.2.enc`** | `7,35 Mo` | `dd11244df213ab76dcce847297d4212af705f57b14671ad34c342b4cad725843` |
+| **`Oracle-Setup-1.0.3.exe`** | `10,74 Mo` | `5d42b58e022b39c9a716ad515fb8ee520d48632228ea10a202361bed1d0d7018` |
+| **`Oracle-Payload-1.0.3.enc`** | `7,38 Mo` | `1fc7c3ab0095b25ba242f7175dacc8a9a409cbf721f90055025b57c251632277` |
 
 ---
 

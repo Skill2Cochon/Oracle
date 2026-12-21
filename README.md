@@ -32,7 +32,7 @@
 
 Star Citizen demande déjà tout à votre CPU et à votre carte graphique. Là où la plupart des « compagnons IA » empilent des modèles locaux de 8 Go de VRAM qui font chuter vos FPS, **Oracle** est forgé en **Rust natif** pour disparaître en arrière-plan et agir comme un véritable ordinateur de bord spatial.
 
-| Critère | **Oracle *(by Sibylla)*** | Assistants IA / Overlays lourds |
+| Critère | **Oracle *(by Sibylla)*** | Autres outils d'assistance |
 | :--- | :---: | :---: |
 | **VRAM utilisée en jeu** | **0 Mo** | 4 à 8 Go |
 | **Charge CPU au repos** | **~0,4 %** | 8 à 25 % |

@@ -8,7 +8,7 @@
 *« Ce que votre vaisseau du XXXᵉ siècle aurait toujours dû savoir faire — sans sacrifier un seul FPS. »*
 
 <p>
-  <a href="https://github.com/Skill2Cochon/Oracle/releases/latest"><img src="https://img.shields.io/badge/Version-v1.0.3-E8AD42?style=for-the-badge" alt="Version v1.0.3" /></a>
+  <a href="https://github.com/Skill2Cochon/Oracle/releases/latest"><img src="https://img.shields.io/badge/Version-v1.0.4-E8AD42?style=for-the-badge" alt="Version v1.0.4" /></a>
   <img src="https://img.shields.io/badge/Windows-10%2F11%20x64-0078D6?style=for-the-badge&logo=windows&logoColor=white" alt="Windows 10/11 x64" />
   <img src="https://img.shields.io/badge/VRAM-0%20Mo-22C55E?style=for-the-badge" alt="0 Mo VRAM" />
   <img src="https://img.shields.io/badge/CPU-~0.4%25-3B82F6?style=for-the-badge" alt="~0,4 % CPU" />
@@ -17,7 +17,7 @@
 </p>
 
 <h3>
-  <a href="https://github.com/Skill2Cochon/Oracle/releases/latest"><strong>⬇ Télécharger Oracle v1.0.3</strong></a>
+  <a href="https://github.com/Skill2Cochon/Oracle/releases/latest"><strong>⬇ Télécharger Oracle v1.0.4</strong></a>
   &nbsp;·&nbsp;
   <a href="https://oracle-sibylla.vercel.app/"><strong>🌐 Site officiel</strong></a>
   &nbsp;·&nbsp;
@@ -37,7 +37,7 @@ Star Citizen demande déjà tout à votre CPU et à votre carte graphique. Là o
 | **VRAM utilisée en jeu** | **0 Mo** | 4 à 8 Go |
 | **Charge CPU au repos** | **~0,4 %** | 8 à 25 % |
 | **Empreinte RAM** | **~55 Mo privés** *(~94 Mo totaux)* | 1,5 à 6 Go |
-| **Poids de l'installateur** | **10,74 Mo** *(sans droits admin)* | 500 Mo à 9 Go |
+| **Poids de l'installateur** | **10,75 Mo** *(sans droits admin)* | 500 Mo à 9 Go |
 | **Source de données** | **API officielle CIG gRPC 20 Hz** + `Game.log` | OCR écran / capture vidéo |
 | **Mises à jour** | **Automatiques au lancement** *(0 désinstall)* | Manuelles |
 | **Conformité CIG & AV** | **0 macro auto · 0 injection · 0 menace Defender** | Risques de faux positifs |
@@ -86,7 +86,7 @@ Fini les crashs bêtes dans le noir, les sorties sans casque en atmosphère toxi
 ### 3. 🛡️ Escouade P2P directe & Overlay 0 Mo VRAM
 - **Communication directe P2P UDP** — Chiffrement **HMAC-SHA256** et découverte STUN : aucune donnée de combat ne transite par un serveur central.
 - **Appairage Discord Sibylla (anti-Visiteur)** — Connexion OAuth2 sécurisée, accès réservé aux rôles autorisés, détection automatique du salon vocal et **1 152 membres Sibylla** intégrés pour distinguer alliés et inconnus en temps réel.
-- **Coordination tactique sans prise de contrôle** — Homme à terre, intrus `[Même vaisseau]`, coéquipier engagé en combat, vérification même serveur *(Shard)*, alignement des missions partagées, CrimeStat d'escouade, maillon faible logistique *(QT / H2 / leurres / coque)* et **transfert de Lead en 1 clic** + carnet d'amis.
+- **Coordination tactique & invitations temps réel** — Auto-détection du Handle Star Citizen depuis la télémétrie (normalisation auto des tags `(@...)`), invitations d'escouade directes via relais Vercel Blob privé (**bannière d'acceptation sur l'écran principal + overlay Win32 + bip sonore**), homme à terre, intrus `[Même vaisseau]`, coéquipier engagé en combat, vérification même serveur *(Shard)*, alignement des missions partagées, CrimeStat d'escouade, maillon faible logistique *(QT / H2 / leurres / coque)* et **transfert de Lead en 1 clic** + carnet d'amis.
 - **Overlay Escouade Win32 GDI (0 Mo VRAM)** — Barre **verticale ou horizontale**, déplaçable en bloc puis verrouillable *(click-through)*, presets **Médecin / Leader / Pilote**, texte monochrome + 1 pastille de sévérité par pilote.
 
 ### 4. 📊 Boîte Noire, Session aUEC/h & Optimiseur SC sans risque
@@ -110,19 +110,19 @@ Fini les crashs bêtes dans le noir, les sorties sans casque en atmosphère toxi
 ## 📦 Installation en 3 étapes
 
 1. **Demandez votre clé personnelle (`SIBYLLA-…`)** — Oracle est **gratuit mais strictement privé** : obtenez votre clé unique auprès de **Skill2Cochon (Sibylla)**.
-2. **Téléchargez et lancez l'installateur** — Récupérez **`Oracle-Setup-1.0.3.exe`** *(10,74 Mo)* depuis les **[Releases officielles](https://github.com/Skill2Cochon/Oracle/releases/latest)**, acceptez la licence privée, saisissez votre clé : l'installation s'effectue dans `%LOCALAPPDATA%\Programs\Oracle` **sans droits administrateur**.
+2. **Téléchargez et lancez l'installateur** — Récupérez **`Oracle-Setup-1.0.4.exe`** *(10,75 Mo)* depuis les **[Releases officielles](https://github.com/Skill2Cochon/Oracle/releases/latest)**, acceptez la licence privée, saisissez votre clé : l'installation s'effectue dans `%LOCALAPPDATA%\Programs\Oracle` **sans droits administrateur**.
 3. **Activez la télémétrie Star Citizen** — Activez la télémétrie officielle dans les options du jeu (`127.0.0.1:2942`), choisissez votre micro et votre bouton Push-to-Talk : **Oracle est prêt**. Toutes les futures mises à jour s'installent **automatiquement au démarrage**.
 
 ### Vérification d'intégrité (`SHA-256`)
 
 ```powershell
-Get-FileHash .\Oracle-Setup-1.0.3.exe -Algorithm SHA256
+Get-FileHash .\Oracle-Setup-1.0.4.exe -Algorithm SHA256
 ```
 
 | Fichier officiel | Taille | Empreinte SHA-256 |
 | :--- | :---: | :--- |
-| **`Oracle-Setup-1.0.3.exe`** | `10,74 Mo` | `5d42b58e022b39c9a716ad515fb8ee520d48632228ea10a202361bed1d0d7018` |
-| **`Oracle-Payload-1.0.3.enc`** | `7,38 Mo` | `1fc7c3ab0095b25ba242f7175dacc8a9a409cbf721f90055025b57c251632277` |
+| **`Oracle-Setup-1.0.4.exe`** | `10,75 Mo` | `28ccdd5b0071889e65a3086e59e61d20892aac1e6fd18422d7c6547126de4bbb` |
+| **`Oracle-Payload-1.0.4.enc`** | `7,39 Mo` | `8c01929e83c575be55228c3837eb3addeea6157c4d1d28d35de5510c12fa4df6` |
 
 ---
 

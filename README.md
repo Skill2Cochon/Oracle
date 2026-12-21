@@ -32,15 +32,17 @@
 
 Star Citizen demande déjà tout à votre CPU et à votre carte graphique. Là où la plupart des « compagnons IA » empilent des modèles locaux de 8 Go de VRAM qui font chuter vos FPS, **Oracle** est forgé en **Rust natif** pour disparaître en arrière-plan et agir comme un véritable ordinateur de bord spatial.
 
-| Critère | **Oracle *(by Sibylla)*** | Autres outils d'assistance |
-| :--- | :---: | :---: |
-| **VRAM utilisée en jeu** | **0 Mo** | 4 à 8 Go |
-| **Charge CPU au repos** | **~0,4 %** | 8 à 25 % |
-| **Empreinte RAM** | **~55 Mo privés** *(~94 Mo totaux)* | 1,5 à 6 Go |
-| **Poids de l'installateur** | **10,75 Mo** *(sans droits admin)* | 500 Mo à 9 Go |
-| **Source de données** | **API officielle CIG gRPC 20 Hz** + `Game.log` | OCR écran / capture vidéo |
-| **Mises à jour** | **Automatiques au lancement** *(0 désinstall)* | Manuelles |
-| **Conformité CIG & AV** | **0 macro auto · 0 injection · 0 menace Defender** | Risques de faux positifs |
+| Critère | **Oracle *(by Sibylla)*** | VoiceAttack | Autres outils d'assistance |
+| :--- | :---: | :---: | :---: |
+| **VRAM utilisée en jeu** | **0 Mo** | 0 Mo | 4 à 8 Go |
+| **Charge CPU au repos** | **~0,4 %** | ~1 à 3 % | 8 à 25 % |
+| **Empreinte RAM** | **~55 Mo privés** *(~94 Mo totaux)* | ~100 à 250 Mo *(.NET + plugins)* | 1,5 à 6 Go |
+| **Poids de l'installateur** | **10,75 Mo** *(sans droits admin)* | ~15 à 50 Mo *(+ packs voix)* | 500 Mo à 9 Go |
+| **Source de données** | **API officielle CIG gRPC 20 Hz** + `Game.log` | Aucune en natif *(voix seule, sans télémétrie)* | OCR écran / capture vidéo |
+| **Proactivité & Escouade** | **GPWS, météo sol, survie, Pyro, boucliers & Escouade P2P** | Non *(réactif uniquement, solo)* | Partiel / sans Escouade P2P |
+| **Mises à jour** | **Automatiques au lancement** *(0 désinstall)* | Manuelles *(+ profils séparés)* | Manuelles |
+| **Conformité CIG & AV** | **Actions gRPC natives · 0 macro auto · 0 menace Defender** | Macros clavier *(sensible aux changements de touches SC)* | Risques de faux positifs |
+| **Tarif** | **Gratuit** *(privé Sibylla)* | Payant *(~10 $ + packs voix)* | Payant / abonnement |
 
 ---
 

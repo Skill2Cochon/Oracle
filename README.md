@@ -6,16 +6,17 @@ Vous connaissiez **Sally 5.0** sur VoiceAttack ? **Oracle** en est le successeur
 
 ---
 
-## Dernière version : `v1.0.11`
+## Dernière version : `v1.0.12`
 
-- **Téléchargement officiel** : [Oracle-Setup-1.0.11.exe](https://github.com/Skill2Cochon/Oracle/releases/tag/v1.0.11) (`19,85 Mo`, sans droits administrateur)
-- **Mises à jour automatiques légères** : pré-contrôle statique discret toutes les 30 minutes (aucune connexion serveur inutile) ; mise à jour intégrée sans désinstaller.
-- **Nouveautés v1.0.11** :
-  - **Overlays `.sq-blade` unifiés, multi-lignes & déplaçables (Drag & Drop)** : notifications et escouade partagent la même lame biseautée `16 px` ARGB32 (0 Mo VRAM, clic traversant). Retour à la ligne automatique **sans aucune troncature**, titres **100 % en français humain** (aucun identifiant technique interne), déplacement libre multi-écrans (coordonnées négatives prises en charge), aperçu instantané et commandes vocales FR.
-  - **Alertes plus intelligentes & zéro faux positif lors des manœuvres** : corrélation des transitions `SCM ↔ NAV ↔ Stealth`, bascules d'alimentation, changements de siège et recharges lentes sur gros vaisseaux. Les alertes vitales de combat restent **instantanées (0 ms)**.
-  - **Escouade P2P bidirectionnelle & secours E2EE renforcé** : résolution du problème de réception UDP Windows sur certains routeurs/NAT (dont Free), preuve bidirectionnelle `punch`/`pong` **rétrocompatible avec `v1.0.10`**, **toujours zéro port à ouvrir**, et secours HTTPS chiffré de bout en bout (E2EE) amélioré.
-  - **Fondation Linux (Alpha)** : premières bases pour **Wine / Proton / Lutris / LUG-Helper** (détection des installations Star Citizen et guide préparatoire ; pas encore d'installateur graphique Linux).
-  - **Conformité CIG & mode Silencieux verrouillé** : zéro action autonome en jeu, **import manuel explicite** de la passphrase locale, mode Muet strictement verrouillé même en combat/Code Rouge, licence officielle CIG Telemetry SDK incluse (`NOTICE_CIG_SDK.txt`).
+- **Téléchargement officiel** : [Oracle-Setup-1.0.12.exe](https://github.com/Skill2Cochon/Oracle/releases/tag/v1.0.12) (`19,86 Mo`, sans droits administrateur)
+- **Mises à jour quasi instantanées (≤ 15 s)** : notification automatique intégrée dès publication (toast visuel discret en combat, zéro coupure audio intrusive) et mise à jour sans désinstaller.
+- **Nouveautés v1.0.12** :
+  - **Refonte UX complète en 4 vues épurées (zéro doublon)** : en-tête fin 54 px sur une seule ligne (**`Cockpit`**, **`Escouade`**, **`Alertes & Voix`**, **`Réglages`**), pillule d'état unique, verrous 1-clic et **popover unique `Overlays`** (visibilité, à l'abri, aperçu 4 notifs, fenêtre escouade).
+  - **Vue `Escouade` clarifiée** : bascule exclusive **`Lames | Tableau`** (plus de vues empilées) et accordéons *Carnet d'Amis* & *Connexion Discord* (les réglages d'overlay sont regroupés dans `Réglages` et le popover en-tête).
+  - **Vue `Alertes & Voix`** : 3 sous-onglets (**`Alertes de vol`** avec sauvegarde automatique immédiate et options conditionnelles, **`Commandes vocales`**, **`Session & Diagnostic`** avec inspecteur avancé replié).
+  - **Vue `Réglages` moderne** : barre latérale verticale à 4 sections, recherche instantanée et barre de sauvegarde visible uniquement lorsqu'une modification est en attente.
+  - **Détection de mise à jour ≤ 15 s** : notification quasi immédiate dès la sortie d'une nouvelle version, avec alerte visuelle discrète même en plein combat (sans son parasite).
+  - **Continuité `v1.0.11`** : overlays `.sq-blade` multi-lignes déplaçables (0 Mo VRAM, clic traversant, 100 % français), corrélation des manœuvres sans fausses alertes, escouade P2P AES-256-GCM bidirectionnelle avec secours E2EE et fondation Linux alpha.
 
 ---
 
@@ -48,9 +49,9 @@ Vous connaissiez **Sally 5.0** sur VoiceAttack ? **Oracle** en est le successeur
 | **VRAM utilisée en jeu** | **0 Mo** | Faible | 4 à 8 Go |
 | **Charge CPU au repos** | **~0,4 %** | Faible | 8 à 25 % |
 | **Empreinte RAM** | **~55 Mo privés** | ~100 Mo | 1,5 à 6 Go |
-| **Poids de l'installateur** | **19,85 Mo** | Variable + packs | 500 Mo à 9 Go |
+| **Poids de l'installateur** | **19,86 Mo** | Variable + packs | 500 Mo à 9 Go |
 | **Configuration** | **Clé en main + vocale FR** | Manuelle complexe | Manuelle / cloud |
-| **Mises à jour** | **Automatiques (CDN léger)** | Manuelles | Manuelles |
+| **Mises à jour** | **Automatiques (≤ 15 s)** | Manuelles | Manuelles |
 | **Conformité CIG & AV** | **0 macro auto · 0 injection · 0 menace Defender** | Selon profils | Risques de faux positifs |
 
 ---
@@ -58,8 +59,8 @@ Vous connaissiez **Sally 5.0** sur VoiceAttack ? **Oracle** en est le successeur
 ## Intégrité & sécurité
 
 - Chaque release est chiffrée (**AES-256-GCM**) et liée à votre poste par certificat personnel délivré par Sibylla.
-- **SHA-256 `Oracle-Setup-1.0.11.exe`** : `f3bd34ca2c0f2fe2cce8a1e93025554a8b2301a4aff498ae90bb34d036731e72`
-- **SHA-256 `Oracle-Payload-1.0.11.enc`** : `a9569c787de447c4f4495dcbd9320a6d08b0c7b6f480fa987174ff9299af7123`
+- **SHA-256 `Oracle-Setup-1.0.12.exe`** : `ee213119687876a4f15e241ea255ea9805848c0845a047312f2d03bb1100f0de`
+- **SHA-256 `Oracle-Payload-1.0.12.enc`** : `315d4862c80b9f41dca54312f310f40bebc24faa595ea826e917b1bc9a3a645c`
 - **Audit binaire anti-PII** : **0 occurrence**.
 - Scan **Windows Defender (`MpCmdRun.exe`)** : **0 menace détectée**.
 - **Site officiel** : https://oracle-sibylla.vercel.app/

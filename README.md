@@ -1,4 +1,4 @@
-# Oracle (by Sibylla)
+﻿# Oracle (by Sibylla)
 
 **Le copilote vocal et tactique de la corporation Sibylla pour Star Citizen — gratuit, sans VoiceAttack, ultra-léger et pensé pour la conformité CIG.**
 
@@ -6,17 +6,16 @@ Vous connaissiez **Sally 5.0** sur VoiceAttack ? **Oracle** en est le successeur
 
 ---
 
-## Dernière version : `v1.0.12`
+## Dernière version : `v1.0.13`
 
-- **Téléchargement officiel** : [Oracle-Setup-1.0.12.exe](https://github.com/Skill2Cochon/Oracle/releases/tag/v1.0.12) (`19,86 Mo`, sans droits administrateur)
+- **Téléchargement officiel** : [Oracle-Setup-1.0.13.exe](https://github.com/Skill2Cochon/Oracle/releases/tag/v1.0.13) (`19,85 Mo`, sans droits administrateur)
 - **Mises à jour quasi instantanées (≤ 15 s)** : notification automatique intégrée dès publication (toast visuel discret en combat, zéro coupure audio intrusive) et mise à jour sans désinstaller.
-- **Nouveautés v1.0.12** :
-  - **Refonte UX complète en 4 vues épurées (zéro doublon)** : en-tête fin 54 px sur une seule ligne (**`Cockpit`**, **`Escouade`**, **`Alertes & Voix`**, **`Réglages`**), pillule d'état unique, verrous 1-clic et **popover unique `Overlays`** (visibilité, à l'abri, aperçu 4 notifs, fenêtre escouade).
-  - **Vue `Escouade` clarifiée** : bascule exclusive **`Lames | Tableau`** (plus de vues empilées) et accordéons *Carnet d'Amis* & *Connexion Discord* (les réglages d'overlay sont regroupés dans `Réglages` et le popover en-tête).
-  - **Vue `Alertes & Voix`** : 3 sous-onglets (**`Alertes de vol`** avec sauvegarde automatique immédiate et options conditionnelles, **`Commandes vocales`**, **`Session & Diagnostic`** avec inspecteur avancé replié).
-  - **Vue `Réglages` moderne** : barre latérale verticale à 4 sections, recherche instantanée et barre de sauvegarde visible uniquement lorsqu'une modification est en attente.
-  - **Détection de mise à jour ≤ 15 s** : notification quasi immédiate dès la sortie d'une nouvelle version, avec alerte visuelle discrète même en plein combat (sans son parasite).
-  - **Continuité `v1.0.11`** : overlays `.sq-blade` multi-lignes déplaçables (0 Mo VRAM, clic traversant, 100 % français), corrélation des manœuvres sans fausses alertes, escouade P2P AES-256-GCM bidirectionnelle avec secours E2EE et fondation Linux alpha.
+- **Nouveautés v1.0.13** :
+  - **Escouade P2P ultra-basse latence & diagnostic live** : chiffrement accéléré par salle, réveil instantané à réception, liaison UDP directe optimisée (unicast vérifié, rafale de reconnexion, mesure de latence aller-retour réelle), détection automatique du type de NAT et secours HTTPS chiffré adaptatif (`2 s / 5 s / 10 s / 15 s`). Pastille transport/latence (`UDP X ms` / `E2EE X ms`) affichée par coéquipier.
+  - **Distinction claire `PERSO` / `ESCOUADE` & zone contestée** : chaque notification indique sa portée (`PERSO` ou `ESCOUADE`), le pseudo du coéquipier apparaît en tête des alertes tactiques concises, et une nouvelle alerte signale automatiquement l'entrée d'un membre en zone contestée ou sans loi (sans doublon).
+  - **Délai de grâce 30 s & anti-doublon combat** : les rappels de partage de contrat patientent `30 s` et s'annulent automatiquement si vous acceptez ou vous alignez entre-temps (les invitations d'escouade restent instantanées). Filtrage anti-doublon actif sur les alertes combat/intrus (`30 s`) et homme à terre (`15 s`).
+  - **Onglet `Notifications` dédié & overlays affinés** : historique complet des pop-ups écran avec pastille `ESCOUADE`/`PERSO`, sévérité et indicateur `Discret` (sans doublon dans `Tout`). Fonds d'overlays plus translucides (~68 %) et diagonales strictement parallèles sur toutes les lames et barres de santé.
+  - **Continuité `v1.0.12`** : interface en 4 vues épurées sans doublon (`Cockpit`, `Escouade`, `Alertes & Voix`, `Réglages`), popover unique `Overlays`, bascule `Lames | Tableau`, alertes en auto-save et ping de mise à jour ≤ 15 s.
 
 ---
 
@@ -49,7 +48,7 @@ Vous connaissiez **Sally 5.0** sur VoiceAttack ? **Oracle** en est le successeur
 | **VRAM utilisée en jeu** | **0 Mo** | Faible | 4 à 8 Go |
 | **Charge CPU au repos** | **~0,4 %** | Faible | 8 à 25 % |
 | **Empreinte RAM** | **~55 Mo privés** | ~100 Mo | 1,5 à 6 Go |
-| **Poids de l'installateur** | **19,86 Mo** | Variable + packs | 500 Mo à 9 Go |
+| **Poids de l'installateur** | **19,85 Mo** | Variable + packs | 500 Mo à 9 Go |
 | **Configuration** | **Clé en main + vocale FR** | Manuelle complexe | Manuelle / cloud |
 | **Mises à jour** | **Automatiques (≤ 15 s)** | Manuelles | Manuelles |
 | **Conformité CIG & AV** | **0 macro auto · 0 injection · 0 menace Defender** | Selon profils | Risques de faux positifs |
@@ -59,8 +58,8 @@ Vous connaissiez **Sally 5.0** sur VoiceAttack ? **Oracle** en est le successeur
 ## Intégrité & sécurité
 
 - Chaque release est chiffrée (**AES-256-GCM**) et liée à votre poste par certificat personnel délivré par Sibylla.
-- **SHA-256 `Oracle-Setup-1.0.12.exe`** : `ee213119687876a4f15e241ea255ea9805848c0845a047312f2d03bb1100f0de`
-- **SHA-256 `Oracle-Payload-1.0.12.enc`** : `315d4862c80b9f41dca54312f310f40bebc24faa595ea826e917b1bc9a3a645c`
+- **SHA-256 `Oracle-Setup-1.0.13.exe`** : `04598d7c85efb25d41508be2923ec9f6e12908ffc5ae88c404a939532bef4d83`
+- **SHA-256 `Oracle-Payload-1.0.13.enc`** : `bec6ee5b839faefb2518afe4e53fd151f32ff1dc3ce35b9ed28e3efaa1c9d38d`
 - **Audit binaire anti-PII** : **0 occurrence**.
 - Scan **Windows Defender (`MpCmdRun.exe`)** : **0 menace détectée**.
 - **Site officiel** : https://oracle-sibylla.vercel.app/

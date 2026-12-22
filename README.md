@@ -6,13 +6,16 @@ Vous connaissiez **Sally 5.0** sur VoiceAttack ? **Oracle** en est le successeur
 
 ---
 
-## Dernière version : `v1.0.14`
+## Dernière version : `v1.0.15`
 
-- **Téléchargement officiel** : [Oracle-Setup-1.0.14.exe](https://github.com/Skill2Cochon/Oracle/releases/tag/v1.0.14) (`19,91 Mo`, sans droits administrateur)
+- **Téléchargement officiel** : [Oracle-Setup-1.0.15.exe](https://github.com/Skill2Cochon/Oracle/releases/tag/v1.0.15) (`19,92 Mo`, sans droits administrateur)
 - **Mises à jour quasi instantanées (≤ 15 s)** : notification automatique intégrée dès publication (toast visuel discret en combat, zéro coupure audio intrusive) et mise à jour sans désinstaller.
-- **Nouveautés v1.0.14** :
-  - **Tablette Wi-Fi LAN à chaud (sans redémarrage, zéro QR `127.0.0.1`)** : activez ou coupez l'accès tablette Wi-Fi instantanément sans relancer Oracle ni cliquer sur *Enregistrer*. Le QR code n'apparaît plus jamais avec `127.0.0.1` tant que le serveur LAN n'est pas réellement actif sur votre IP Wi-Fi locale.
-  - **Continuité `v1.0.13`** : P2P ultra-basse latence (RTT/NAT live, pastille transport par coéquipier), distinction `PERSO` / `ESCOUADE` & alerte zone contestée, délai de grâce `30 s` sur les missions, anti-doublon combat, onglet `Notifications` dédié, overlays translucides ~68 % à diagonales parallèles et interface 4 vues sans doublon.
+- **Nouveautés v1.0.15** :
+  - **Overlay Win32 ↔ Oracle unifiés (source unique)** : même télémétrie locale temps réel, mêmes rôles automatiques, en-têtes `◆ Escouade (N)` en vue Commandant, biseaux parallèles `−16,5°` et translucidités ~68 % harmonisées.
+  - **Alignement mission multi-membres fiable** : si le Leader n'a pas de contrat actif, Oracle affiche de façon cohérente le contrat actif d'un membre de l'escouade (`Contrat actif (<pseudo>) : ...`).
+  - **Notifications épurées sans doublon `PERSO` / `ESCOUADE`** : la portée s'affiche uniquement via la pastille `[PERSO]` / `[ESCOUADE]` dans Oracle, tandis que les titres overlay restent nets (`Zone tactique`, `Portes ouvertes`, `Anti-collision sol`).
+  - **UX Discord OAuth2 propre** : page d'information claire si la connexion Discord OAuth2 n'est pas encore activée côté serveur (le code d'escouade manuel reste disponible immédiatement).
+  - **Continuité `v1.0.14` / `v1.0.13`** : Tablette Wi-Fi LAN à chaud (zéro QR `127.0.0.1`), P2P ultra-basse latence (RTT/NAT live), délai de grâce `30 s` missions, anti-doublon combat et onglet `Notifications` dédié.
 
 ---
 
@@ -45,7 +48,7 @@ Vous connaissiez **Sally 5.0** sur VoiceAttack ? **Oracle** en est le successeur
 | **VRAM utilisée en jeu** | **0 Mo** | Faible | 4 à 8 Go |
 | **Charge CPU au repos** | **~0,4 %** | Faible | 8 à 25 % |
 | **Empreinte RAM** | **~55 Mo privés** | ~100 Mo | 1,5 à 6 Go |
-| **Poids de l'installateur** | **19,91 Mo** | Variable + packs | 500 Mo à 9 Go |
+| **Poids de l'installateur** | **19,92 Mo** | Variable + packs | 500 Mo à 9 Go |
 | **Configuration** | **Clé en main + vocale FR** | Manuelle complexe | Manuelle / cloud |
 | **Mises à jour** | **Automatiques (≤ 15 s)** | Manuelles | Manuelles |
 | **Conformité CIG & AV** | **0 macro auto · 0 injection · 0 menace Defender** | Selon profils | Risques de faux positifs |
@@ -55,8 +58,8 @@ Vous connaissiez **Sally 5.0** sur VoiceAttack ? **Oracle** en est le successeur
 ## Intégrité & sécurité
 
 - Chaque release est chiffrée (**AES-256-GCM**) et liée à votre poste par certificat personnel délivré par Sibylla.
-- **SHA-256 `Oracle-Setup-1.0.14.exe`** : `dd9a57ae79f7dec1a7c82796a519a3974bd2dafa4835549f4fd1b67e872b0ca0`
-- **SHA-256 `Oracle-Payload-1.0.14.enc`** : `02e5c9103e4a4f9814ab5ff7bc3eef9fcb546ea28d5217a297c75812d2fce8ab`
+- **SHA-256 `Oracle-Setup-1.0.15.exe`** : `998c8afc1f74f17b4f583ab1c4b85814208c6d08e2abef813996c0f4ad1cd419`
+- **SHA-256 `Oracle-Payload-1.0.15.enc`** : `2af06c073695072e82773c7f95cea72c0e6330a1ef59e63d34a9b1465f98b0b5`
 - **Audit binaire anti-PII** : **0 occurrence**.
 - Scan **Windows Defender (`MpCmdRun.exe`)** : **0 menace détectée**.
 - **Site officiel** : https://oracle-sibylla.vercel.app/

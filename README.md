@@ -6,16 +6,15 @@ Vous connaissiez **Sally 5.0** sur VoiceAttack ? **Oracle** en est le successeur
 
 ---
 
-## Dernière version : `v1.0.15`
+## Dernière version : `v1.0.16`
 
-- **Téléchargement officiel** : [Oracle-Setup-1.0.15.exe](https://github.com/Skill2Cochon/Oracle/releases/tag/v1.0.15) (`19,92 Mo`, sans droits administrateur)
+- **Téléchargement officiel** : [Oracle-Setup-1.0.16.exe](https://github.com/Skill2Cochon/Oracle/releases/tag/v1.0.16) (`19,96 Mo`, sans droits administrateur)
 - **Mises à jour quasi instantanées (≤ 15 s)** : notification automatique intégrée dès publication (toast visuel discret en combat, zéro coupure audio intrusive) et mise à jour sans désinstaller.
-- **Nouveautés v1.0.15** :
-  - **Overlay Win32 ↔ Oracle unifiés (source unique)** : même télémétrie locale temps réel, mêmes rôles automatiques, en-têtes `◆ Escouade (N)` en vue Commandant, biseaux parallèles `−16,5°` et translucidités ~68 % harmonisées.
-  - **Alignement mission multi-membres fiable** : si le Leader n'a pas de contrat actif, Oracle affiche de façon cohérente le contrat actif d'un membre de l'escouade (`Contrat actif (<pseudo>) : ...`).
-  - **Notifications épurées sans doublon `PERSO` / `ESCOUADE`** : la portée s'affiche uniquement via la pastille `[PERSO]` / `[ESCOUADE]` dans Oracle, tandis que les titres overlay restent nets (`Zone tactique`, `Portes ouvertes`, `Anti-collision sol`).
-  - **UX Discord OAuth2 propre** : page d'information claire si la connexion Discord OAuth2 n'est pas encore activée côté serveur (le code d'escouade manuel reste disponible immédiatement).
-  - **Continuité `v1.0.14` / `v1.0.13`** : Tablette Wi-Fi LAN à chaud (zéro QR `127.0.0.1`), P2P ultra-basse latence (RTT/NAT live), délai de grâce `30 s` missions, anti-doublon combat et onglet `Notifications` dédié.
+- **Nouveautés v1.0.16** :
+  - **Refonte complète de la reconnaissance vocale française** : plus de **1 800 tournures naturelles** (vol, hangar, tour de contrôle/ATC, parking, combat, leurres, ciblage, interfaces, Tobii, minuteurs, réglages, alertes, vitesse vocale, overlays) couvrant 4 styles de parole (militaire/RP, naturel, pressé/argot, anglicismes Star Citizen).
+  - **Tolérance orale & zéro faux positif Discord** : gestion des accents et élisions françaises (`l'`, `d'`, `j'`, `qu'`, etc.), repli intelligent ignorant les interjections/politesse (`stp`, `sally`, `vite`, etc.) et filtrage strict empêchant le bavardage Discord de déclencher des commandes.
+  - **Grammaire vocale Windows SAPI 5 unifiée** : règles de réglages, vues Commandant/Escouade, alertes et seuils intégrées directement dans la grammaire française native.
+  - **Continuité `v1.0.15` / `v1.0.14` / `v1.0.13`** : Overlay Win32 ↔ Oracle unifiés, alignement mission multi-membres, notifications épurées sans doublon `PERSO`/`ESCOUADE`, Tablette Wi-Fi LAN à chaud et P2P ultra-basse latence.
 
 ---
 
@@ -48,7 +47,7 @@ Vous connaissiez **Sally 5.0** sur VoiceAttack ? **Oracle** en est le successeur
 | **VRAM utilisée en jeu** | **0 Mo** | Faible | 4 à 8 Go |
 | **Charge CPU au repos** | **~0,4 %** | Faible | 8 à 25 % |
 | **Empreinte RAM** | **~55 Mo privés** | ~100 Mo | 1,5 à 6 Go |
-| **Poids de l'installateur** | **19,92 Mo** | Variable + packs | 500 Mo à 9 Go |
+| **Poids de l'installateur** | **19,96 Mo** | Variable + packs | 500 Mo à 9 Go |
 | **Configuration** | **Clé en main + vocale FR** | Manuelle complexe | Manuelle / cloud |
 | **Mises à jour** | **Automatiques (≤ 15 s)** | Manuelles | Manuelles |
 | **Conformité CIG & AV** | **0 macro auto · 0 injection · 0 menace Defender** | Selon profils | Risques de faux positifs |
@@ -58,8 +57,8 @@ Vous connaissiez **Sally 5.0** sur VoiceAttack ? **Oracle** en est le successeur
 ## Intégrité & sécurité
 
 - Chaque release est chiffrée (**AES-256-GCM**) et liée à votre poste par certificat personnel délivré par Sibylla.
-- **SHA-256 `Oracle-Setup-1.0.15.exe`** : `998c8afc1f74f17b4f583ab1c4b85814208c6d08e2abef813996c0f4ad1cd419`
-- **SHA-256 `Oracle-Payload-1.0.15.enc`** : `2af06c073695072e82773c7f95cea72c0e6330a1ef59e63d34a9b1465f98b0b5`
+- **SHA-256 `Oracle-Setup-1.0.16.exe`** : `97ba0a6b103262237ec3d34b9f2939433bf3cbc38981d6582c3a5e48633e9302`
+- **SHA-256 `Oracle-Payload-1.0.16.enc`** : `01a9e2a8887efccbf1e2f0a94a6dad10a5683dd0b2695af4b72617a9e8c7af63`
 - **Audit binaire anti-PII** : **0 occurrence**.
 - Scan **Windows Defender (`MpCmdRun.exe`)** : **0 menace détectée**.
 - **Site officiel** : https://oracle-sibylla.vercel.app/

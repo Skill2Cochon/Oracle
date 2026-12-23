@@ -6,18 +6,16 @@ Vous connaissiez **Sally 5.0** sur VoiceAttack ? **Oracle** en est le successeur
 
 ---
 
-## Dernière version : `v1.0.17`
+## Dernière version : `v1.0.18`
 
-- **Téléchargement officiel** : [Oracle-Setup-1.0.17.exe](https://github.com/Skill2Cochon/Oracle/releases/tag/v1.0.17) (`18,28 Mo`, sans droits administrateur)
+- **Téléchargement officiel** : [Oracle-Setup-1.0.18.exe](https://github.com/Skill2Cochon/Oracle/releases/tag/v1.0.18) (`18,28 Mo`, sans droits administrateur)
 - **Mises à jour quasi instantanées (≤ 15 s)** : notification automatique intégrée dès publication (toast visuel discret en combat, zéro coupure audio intrusive) et mise à jour sans désinstaller.
-- **Nouveautés v1.0.17** :
-  - **254 silhouettes vectorielles 3D embarquées hors-ligne** : rendu net instantané pour les vaisseaux FleetYards Preset B et allègement de l'installateur (`18,28 Mo` contre `19,96 Mo`).
-  - **Icônes de rôles tactiques haute netteté** : 7 icônes 2-tons anti-aliasées en overlay (pilote, infanterie, médecin, ingénieur, canonnier, opérateur, transporteur).
-  - **Overlay FPS discret** : pilule compacte `166 × 26 px` affichant `FPS · SRV`, traversée par les clics en permanence, ancrable dans les 4 coins avec marge réglable et 0 % CPU au repos.
-  - **Éditeur complet de profils vocaux hors-ligne** : création/import de profils `.vap`, multi-variantes naturelles, sélection de réponse audio (Sally, R2-TAC, bip discret ou muet) et test en direct.
-  - **Gestion d'escouade Commandant** : création, renommage, équipes dynamiques, assignation des rôles/rangs et dissolution avec synchronisation temps réel.
-  - **Bascules vocales Silence / Sally / R2 renforcées** : 171 tournures françaises naturelles supplémentaires avec filtrage anti-bavardage Discord.
-  - **Continuité `v1.0.16` / `v1.0.15` / `v1.0.14`** : grammaire vocale FR unifiée (1 800+ variantes), Overlay Win32 ↔ Oracle unifiés, alignement mission et Tablette Wi-Fi LAN à chaud.
+- **Nouveautés v1.0.18** :
+  - **Overlays & notifications limités à Star Citizen** : masquage automatique dès que vous quittez la fenêtre du jeu (détection lecture seule compatible EAC, exceptions propres en mode Glisser et aperçu manuel).
+  - **Escouades cohérentes & menus déroulants stables** : équipe initiale au nom de l'escouade, listes déroulantes Commandant stables pendant les rafraîchissements, icônes 2-tons nettes et pseudo complet en taille `S`.
+  - **Première installation silencieuse par défaut** : mode **Muet**, écoute vocale coupée et toutes les alertes désactivées au premier lancement.
+  - **Onglet unifié `Réglages → Connexion`** : **Star Citizen** (télémétrie 20 Hz, clé locale & dossier du jeu) au-dessus de **Discord** (OAuth2, Handle & escouade).
+  - **Continuité `v1.0.17` / `v1.0.16`** : 254 silhouettes vectorielles 3D embarquées hors-ligne, overlay FPS discret, éditeur `/profiles`, gestion d'escouade Commandant et 1 800+ variantes vocales FR.
 
 ---
 
@@ -60,8 +58,8 @@ Vous connaissiez **Sally 5.0** sur VoiceAttack ? **Oracle** en est le successeur
 ## Intégrité & sécurité
 
 - Chaque release est chiffrée (**AES-256-GCM**) et liée à votre poste par certificat personnel délivré par Sibylla.
-- **SHA-256 `Oracle-Setup-1.0.17.exe`** : `9b6d5ced2fc86a432974ce7a550a575536084a560969a264d73bff648131c27a`
-- **SHA-256 `Oracle-Payload-1.0.17.enc`** : `26516b911cb7418999d00adfbe6c85df7733608f50ac1400b3be8082b63fc92d`
+- **SHA-256 `Oracle-Setup-1.0.18.exe`** : `74d564514a91db91d602148203f2e05c74b02711baa2e5289b472a2a2c59daa9`
+- **SHA-256 `Oracle-Payload-1.0.18.enc`** : `692cb422c5efe68667b8b1c426c8506c7421ad1eff6fa2f48ec8967408cb7e3f`
 - **Audit binaire anti-PII** : **0 occurrence**.
 - Scan **Windows Defender (`MpCmdRun.exe`)** : **0 menace détectée**.
 - **Site officiel** : https://oracle-sibylla.vercel.app/

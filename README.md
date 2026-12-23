@@ -1,4 +1,4 @@
-﻿# Oracle (by Sibylla)
+# Oracle (by Sibylla)
 
 **Le copilote vocal et tactique de la corporation Sibylla pour Star Citizen — gratuit, sans VoiceAttack, ultra-léger et pensé pour la conformité CIG.**
 
@@ -6,15 +6,18 @@ Vous connaissiez **Sally 5.0** sur VoiceAttack ? **Oracle** en est le successeur
 
 ---
 
-## Dernière version : `v1.0.16`
+## Dernière version : `v1.0.17`
 
-- **Téléchargement officiel** : [Oracle-Setup-1.0.16.exe](https://github.com/Skill2Cochon/Oracle/releases/tag/v1.0.16) (`19,96 Mo`, sans droits administrateur)
+- **Téléchargement officiel** : [Oracle-Setup-1.0.17.exe](https://github.com/Skill2Cochon/Oracle/releases/tag/v1.0.17) (`18,28 Mo`, sans droits administrateur)
 - **Mises à jour quasi instantanées (≤ 15 s)** : notification automatique intégrée dès publication (toast visuel discret en combat, zéro coupure audio intrusive) et mise à jour sans désinstaller.
-- **Nouveautés v1.0.16** :
-  - **Refonte complète de la reconnaissance vocale française** : plus de **1 800 tournures naturelles** (vol, hangar, tour de contrôle/ATC, parking, combat, leurres, ciblage, interfaces, Tobii, minuteurs, réglages, alertes, vitesse vocale, overlays) couvrant 4 styles de parole (militaire/RP, naturel, pressé/argot, anglicismes Star Citizen).
-  - **Tolérance orale & zéro faux positif Discord** : gestion des accents et élisions françaises (`l'`, `d'`, `j'`, `qu'`, etc.), repli intelligent ignorant les interjections/politesse (`stp`, `sally`, `vite`, etc.) et filtrage strict empêchant le bavardage Discord de déclencher des commandes.
-  - **Grammaire vocale Windows SAPI 5 unifiée** : règles de réglages, vues Commandant/Escouade, alertes et seuils intégrées directement dans la grammaire française native.
-  - **Continuité `v1.0.15` / `v1.0.14` / `v1.0.13`** : Overlay Win32 ↔ Oracle unifiés, alignement mission multi-membres, notifications épurées sans doublon `PERSO`/`ESCOUADE`, Tablette Wi-Fi LAN à chaud et P2P ultra-basse latence.
+- **Nouveautés v1.0.17** :
+  - **254 silhouettes vectorielles 3D embarquées hors-ligne** : rendu net instantané pour les vaisseaux FleetYards Preset B et allègement de l'installateur (`18,28 Mo` contre `19,96 Mo`).
+  - **Icônes de rôles tactiques haute netteté** : 7 icônes 2-tons anti-aliasées en overlay (pilote, infanterie, médecin, ingénieur, canonnier, opérateur, transporteur).
+  - **Overlay FPS discret** : pilule compacte `166 × 26 px` affichant `FPS · SRV`, traversée par les clics en permanence, ancrable dans les 4 coins avec marge réglable et 0 % CPU au repos.
+  - **Éditeur complet de profils vocaux hors-ligne** : création/import de profils `.vap`, multi-variantes naturelles, sélection de réponse audio (Sally, R2-TAC, bip discret ou muet) et test en direct.
+  - **Gestion d'escouade Commandant** : création, renommage, équipes dynamiques, assignation des rôles/rangs et dissolution avec synchronisation temps réel.
+  - **Bascules vocales Silence / Sally / R2 renforcées** : 171 tournures françaises naturelles supplémentaires avec filtrage anti-bavardage Discord.
+  - **Continuité `v1.0.16` / `v1.0.15` / `v1.0.14`** : grammaire vocale FR unifiée (1 800+ variantes), Overlay Win32 ↔ Oracle unifiés, alignement mission et Tablette Wi-Fi LAN à chaud.
 
 ---
 
@@ -47,7 +50,7 @@ Vous connaissiez **Sally 5.0** sur VoiceAttack ? **Oracle** en est le successeur
 | **VRAM utilisée en jeu** | **0 Mo** | Faible | 4 à 8 Go |
 | **Charge CPU au repos** | **~0,4 %** | Faible | 8 à 25 % |
 | **Empreinte RAM** | **~55 Mo privés** | ~100 Mo | 1,5 à 6 Go |
-| **Poids de l'installateur** | **19,96 Mo** | Variable + packs | 500 Mo à 9 Go |
+| **Poids de l'installateur** | **18,28 Mo** | Variable + packs | 500 Mo à 9 Go |
 | **Configuration** | **Clé en main + vocale FR** | Manuelle complexe | Manuelle / cloud |
 | **Mises à jour** | **Automatiques (≤ 15 s)** | Manuelles | Manuelles |
 | **Conformité CIG & AV** | **0 macro auto · 0 injection · 0 menace Defender** | Selon profils | Risques de faux positifs |
@@ -57,8 +60,8 @@ Vous connaissiez **Sally 5.0** sur VoiceAttack ? **Oracle** en est le successeur
 ## Intégrité & sécurité
 
 - Chaque release est chiffrée (**AES-256-GCM**) et liée à votre poste par certificat personnel délivré par Sibylla.
-- **SHA-256 `Oracle-Setup-1.0.16.exe`** : `97ba0a6b103262237ec3d34b9f2939433bf3cbc38981d6582c3a5e48633e9302`
-- **SHA-256 `Oracle-Payload-1.0.16.enc`** : `01a9e2a8887efccbf1e2f0a94a6dad10a5683dd0b2695af4b72617a9e8c7af63`
+- **SHA-256 `Oracle-Setup-1.0.17.exe`** : `9b6d5ced2fc86a432974ce7a550a575536084a560969a264d73bff648131c27a`
+- **SHA-256 `Oracle-Payload-1.0.17.enc`** : `26516b911cb7418999d00adfbe6c85df7733608f50ac1400b3be8082b63fc92d`
 - **Audit binaire anti-PII** : **0 occurrence**.
 - Scan **Windows Defender (`MpCmdRun.exe`)** : **0 menace détectée**.
 - **Site officiel** : https://oracle-sibylla.vercel.app/

@@ -2,26 +2,26 @@
 
 Compagnon vocal et tableau de bord pour **Star Citizen**, à télémétrie **100 % locale**. Projet indépendant, ni approuvé ni supporté par Cloud Imperium Games.
 
-## Dernière version : **v1.1.0**
+## Dernière version : **v1.2.0**
 
-- **Meilleure route maintenant** : un bouton du Cockpit lit votre vaisseau, votre argent et votre position, puis donne le trajet A→B au meilleur rendement. Deux interrupteurs : **Risque** (pads exposés, chargement manuel, marchandises illégales) et **Retour chargé** (A→B puis B→A ou B→C).
-- **Onglet Trade** : boucles commerciales, étape par étape, avec les prix UEX.
-- **Réponses écrites** : « où acheter un MedPen », « blueprint du Omnisky », « où vendre de l'or », « où louer un Cutlass Black ». Tolère les fautes de frappe, sans IA.
-- **Maintenant** : l'alerte la plus utile du moment (santé, oxygène, carburant, coque, recherche, panne RSI) et la mission suivie avec son objectif.
-- **Interface simplifiée** : un sujet par écran, options regroupées dans Réglages, textes plus grands.
-- **Vie privée** : les annonces issues de la télémétrie utilisent uniquement la voix Windows locale.
+- **Routes plus sûres** : Oracle préfère les stocks abondants, tient compte de l'âge de chaque relevé et peut mélanger plusieurs marchandises dans la soute. Touchez un stock pour le corriger avec ce que vous lisez au kiosque.
+- **Chrono de réassort** : il démarre quand vous lancez un achat. Oracle apprend la durée quand vous confirmez que le stock est revenu.
+- **Train d'atterrissage** : aucune alerte de train pendant 30 s après un mouvement ou un décollage.
+- **Vaisseau oublié** : plus de rappel après l'ouverture du terminal de flotte, un délai pour s'y rendre, et un seul rappel par escale.
+- **Cockpit refait** : route en étapes, tuiles à icônes pour les émotes et les commandes, journal sans lignes techniques.
+- **Nouvelle icône** : l'œil doré de Sibylla.
 
 Les prix viennent d'UEX Corp, les missions et blueprints du Star Citizen Wiki. Votre télémétrie reste sur votre PC.
 
 ## Téléchargement
-Téléchargez `Oracle-Setup-1.1.0.exe` dans la [dernière release publique](https://github.com/Skill2Cochon/Oracle/releases/tag/v1.1.0).
+Téléchargez `Oracle-Setup-1.2.0.exe` dans la [dernière release publique](https://github.com/Skill2Cochon/Oracle/releases/tag/v1.2.0).
 
 > Une clé d'activation personnelle délivrée par l'équipe Sibylla est requise lors de l'installation.
 
-## Empreintes SHA-256 (v1.1.0)
+## Empreintes SHA-256 (v1.2.0)
 ``
-e916a28092d5ed9f684b94d78602140bf95cb093fcb7dcd1a935b4f57a9b2547  Oracle-Setup-1.1.0.exe   (18,26 Mo)
-e45232cf53b7d81e5164df520797aec6256a7287adfca8ef897668966e75bffc  Oracle-Payload-1.1.0.enc (14,88 Mo)
+711269b44b58ea82c7de6c0a0a6944000b7d44b9eb030fbd8f8a7dc708e21dc1  Oracle-Setup-1.2.0.exe   (18,45 Mo)
+100f0f7131feb1fe06cd242729e57a1762749e731a00a68cfa04b312356a0578  Oracle-Payload-1.2.0.enc (14,97 Mo)
 ``
 
 ## Portails officiels

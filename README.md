@@ -2,7 +2,12 @@
 
 Compagnon vocal et tableau de bord pour **Star Citizen**, à télémétrie **100 % locale**. Projet indépendant, ni approuvé ni supporté par Cloud Imperium Games.
 
-## Dernière version : **v1.2.0**
+## Dernière version : **v1.2.1**
+
+- **Compteurs gardés** : gains, durée de jeu, FPS par zone et Boîte Noire continuent après un redémarrage ou une mise à jour. Une nouvelle session commence après 4 h de pause.
+- **Réglages de route gardés** : Risque, Retour chargé et soute corrigée ne sont plus oubliés à la fermeture.
+
+### Ajouté en v1.2.0
 
 - **Routes plus sûres** : Oracle préfère les stocks abondants, tient compte de l'âge de chaque relevé et peut mélanger plusieurs marchandises dans la soute. Touchez un stock pour le corriger avec ce que vous lisez au kiosque.
 - **Chrono de réassort** : il démarre quand vous lancez un achat. Oracle apprend la durée quand vous confirmez que le stock est revenu.
@@ -14,14 +19,14 @@ Compagnon vocal et tableau de bord pour **Star Citizen**, à télémétrie **100
 Les prix viennent d'UEX Corp, les missions et blueprints du Star Citizen Wiki. Votre télémétrie reste sur votre PC.
 
 ## Téléchargement
-Téléchargez `Oracle-Setup-1.2.0.exe` dans la [dernière release publique](https://github.com/Skill2Cochon/Oracle/releases/tag/v1.2.0).
+Téléchargez `Oracle-Setup-1.2.1.exe` dans la [dernière release publique](https://github.com/Skill2Cochon/Oracle/releases/tag/v1.2.1).
 
 > Une clé d'activation personnelle délivrée par l'équipe Sibylla est requise lors de l'installation.
 
-## Empreintes SHA-256 (v1.2.0)
+## Empreintes SHA-256 (v1.2.1)
 ``
-711269b44b58ea82c7de6c0a0a6944000b7d44b9eb030fbd8f8a7dc708e21dc1  Oracle-Setup-1.2.0.exe   (18,45 Mo)
-100f0f7131feb1fe06cd242729e57a1762749e731a00a68cfa04b312356a0578  Oracle-Payload-1.2.0.enc (14,97 Mo)
+ee9e16c67b00b6ea153edea41cdf3dfce2fc28ff571fbf4e7c91038ee1273b70  Oracle-Setup-1.2.1.exe   (18,49 Mo)
+242ebf77867d189df9968dc43a05608a1dc19ee0ae7b1bbd0669e71694d0250b  Oracle-Payload-1.2.1.enc (15,01 Mo)
 ``
 
 ## Portails officiels

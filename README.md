@@ -2,7 +2,15 @@
 
 Compagnon vocal et tableau de bord pour **Star Citizen**, à télémétrie **100 % locale**. Projet indépendant, ni approuvé ni supporté par Cloud Imperium Games.
 
-## Dernière version : **v1.2.1**
+## Dernière version : **v1.3.0**
+
+- **Sally et R2 inclus** : une installation neuve a tout de suite ses commandes vocales et tous leurs sons. Les installations sans profil sont réparées au démarrage ; un profil personnel n'est pas touché.
+- **Voix plus naturelle** : réponses courtes, chiffres arrondis, plus de coordonnées X/Y/Z lues à voix haute.
+- **Hologrammes 3D** : vaisseau et pilote tournent avec la boussole, les boucliers et la hauteur du sol.
+- **Liste de quêtes en jeu** : mission suivie, route suivie, chronos et notes. Dites « ajoute une note… », « cache mes quêtes » ou « déplace mes quêtes ».
+- **Trade rangé dans Industrie**, à côté de Minage.
+
+### Ajouté en v1.2.1
 
 - **Compteurs gardés** : gains, durée de jeu, FPS par zone et Boîte Noire continuent après un redémarrage ou une mise à jour. Une nouvelle session commence après 4 h de pause.
 - **Réglages de route gardés** : Risque, Retour chargé et soute corrigée ne sont plus oubliés à la fermeture.
@@ -19,14 +27,14 @@ Compagnon vocal et tableau de bord pour **Star Citizen**, à télémétrie **100
 Les prix viennent d'UEX Corp, les missions et blueprints du Star Citizen Wiki. Votre télémétrie reste sur votre PC.
 
 ## Téléchargement
-Téléchargez `Oracle-Setup-1.2.1.exe` dans la [dernière release publique](https://github.com/Skill2Cochon/Oracle/releases/tag/v1.2.1).
+Téléchargez `Oracle-Setup-1.3.0.exe` dans la [dernière release publique](https://github.com/Skill2Cochon/Oracle/releases/tag/v1.3.0).
 
 > Une clé d'activation personnelle délivrée par l'équipe Sibylla est requise lors de l'installation.
 
-## Empreintes SHA-256 (v1.2.1)
+## Empreintes SHA-256 (v1.3.0)
 ``
-ee9e16c67b00b6ea153edea41cdf3dfce2fc28ff571fbf4e7c91038ee1273b70  Oracle-Setup-1.2.1.exe   (18,49 Mo)
-242ebf77867d189df9968dc43a05608a1dc19ee0ae7b1bbd0669e71694d0250b  Oracle-Payload-1.2.1.enc (15,01 Mo)
+b153424eeb951123aed3bff42dd00a3012593cc2173fcba289ac293e7372a594  Oracle-Setup-1.3.0.exe   (32,09 Mo)
+3f15faaad5a60dec149f5f50e5765b2d590f33a024f9325bc85bd790cf659c8b  Oracle-Payload-1.3.0.enc (28,61 Mo)
 ``
 
 ## Portails officiels

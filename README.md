@@ -2,7 +2,14 @@
 
 Compagnon vocal et tableau de bord pour **Star Citizen**, à télémétrie **100 % locale**. Projet indépendant, ni approuvé ni supporté par Cloud Imperium Games.
 
-## Dernière version : **v1.7.0**
+## Dernière version : **v1.8.0**
+
+- **Une deuxième voix : Augure.** C'est la version masculine de Sally : calme, précise, avec un humour pince-sans-rire de temps en temps, jamais en combat. Augure a 335 répliques à lui et vous dit « vous, commandant ».
+- **C'est vous qui choisissez.** Dites « Augure » ou « Sally » : celui que vous appelez répond et garde la parole. Vous pouvez aussi cliquer sur son nom en bas de la fenêtre, sur la tablette ou dans Réglages, Micro et voix.
+- **Votre choix est gardé**, même après une alerte rouge, le mode muet ou un redémarrage. R2 ne change pas.
+- **Tous vos ordres marchent avec les deux noms** : « Augure, coupe les boucliers » comme « Sally, coupe les boucliers ».
+
+### Ajouté en v1.7.0
 
 - **Un nouveau pilote** : le petit personnage est remplacé par un vrai pilote en armure, net et détaillé. Il flotte pendant les sorties dans l'espace, s'agenouille quand vous êtes à terre et change de couleur avec votre santé.
 - **Une nouvelle boussole** : graduée, lumineuse et nette à toutes les tailles, avec le cap écrit sur le cadran et des jauges qui se vident.
@@ -61,14 +68,14 @@ Compagnon vocal et tableau de bord pour **Star Citizen**, à télémétrie **100
 Les prix viennent d'UEX Corp, les missions et blueprints du Star Citizen Wiki. Votre télémétrie reste sur votre PC.
 
 ## Téléchargement
-Téléchargez `Oracle-Setup-1.7.0.exe` dans la [dernière release publique](https://github.com/Skill2Cochon/Oracle/releases/tag/v1.7.0).
+Téléchargez `Oracle-Setup-1.8.0.exe` dans la [dernière release publique](https://github.com/Skill2Cochon/Oracle/releases/tag/v1.8.0).
 
 > Une clé d'activation personnelle délivrée par l'équipe Sibylla est requise lors de l'installation.
 
-## Empreintes SHA-256 (v1.7.0)
+## Empreintes SHA-256 (v1.8.0)
 ``
-e8a2b9ce777ae476f9df02c5b129a4dc327abb90d8437d65dc1b8b78dd3e0a81  Oracle-Setup-1.7.0.exe   (32,43 Mo)
-16cbb4319a7305a543ac9f38ca70ded0a3763526724436139d8b2cc95370e257  Oracle-Payload-1.7.0.enc (28,96 Mo)
+51aa07e1a9e141231d0c2a71670b1187b60e8e80c529ce39269119b894d42395  Oracle-Setup-1.8.0.exe   (45,68 Mo)
+e5db203101014ed8ebc08a027517034174de5d6250cb6f6e4f0307254ba976e1  Oracle-Payload-1.8.0.enc (42,20 Mo)
 ``
 
 ## Portails officiels

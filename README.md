@@ -2,7 +2,20 @@
 
 Compagnon vocal et tableau de bord pour **Star Citizen**, à télémétrie **100 % locale**. Projet indépendant, ni approuvé ni supporté par Cloud Imperium Games.
 
-## Dernière version : **v1.8.0**
+## Dernière version : **v1.9.0**
+
+- **Un Cockpit en blocs** : déplacez, agrandissez ou détachez chaque bloc. Ils s'aimantent entre eux, et la fenêtre prend la taille de vos blocs.
+- **Les bons outils au bon moment** : minage, récupération, livraisons, ravitaillement, hangar exécutif et scanner apparaissent selon ce que vous faites. Vous pouvez aussi les choisir vous-même.
+- **Un nouveau style, « cristal transparent »** : des plaques de verre légères, une planète en fond, et une page Session refaite où tout est visible.
+- **Un vaisseau en 3D qui s'incline** : le jeu ne donne pas l'inclinaison, Oracle l'estime d'après votre trajectoire. Le pilote s'affiche avec ou sans son casque.
+- **Une fenêtre plus nette** : plus de barre Windows, juste réduire et fermer.
+- **Des explications à la demande** : un petit « i » à côté des titres dit à quoi sert chaque réglage, et ce qui change si vous mettez plus ou moins.
+- **Une zone d'écoute réglable** : faites glisser la zone verte du micro plus haut ou plus bas.
+- **Augure varie ses phrases** : 599 nouvelles répliques, jusqu'à 20 façons de dire les alertes les plus fréquentes, sans répétition.
+- **Sally ou Augure dans les Profils**, et un bouton Muet bien visible.
+- **Plus simple** : les rôles d'escouade et les restes du partage entre joueurs sont retirés.
+
+### Ajouté en v1.8.0
 
 - **Une deuxième voix : Augure.** C'est la version masculine de Sally : calme, précise, avec un humour pince-sans-rire de temps en temps, jamais en combat. Augure a 335 répliques à lui et vous dit « vous, commandant ».
 - **C'est vous qui choisissez.** Dites « Augure » ou « Sally » : celui que vous appelez répond et garde la parole. Vous pouvez aussi cliquer sur son nom en bas de la fenêtre, sur la tablette ou dans Réglages, Micro et voix.
@@ -68,14 +81,14 @@ Compagnon vocal et tableau de bord pour **Star Citizen**, à télémétrie **100
 Les prix viennent d'UEX Corp, les missions et blueprints du Star Citizen Wiki. Votre télémétrie reste sur votre PC.
 
 ## Téléchargement
-Téléchargez `Oracle-Setup-1.8.0.exe` dans la [dernière release publique](https://github.com/Skill2Cochon/Oracle/releases/tag/v1.8.0).
+Téléchargez `Oracle-Setup-1.9.0.exe` dans la [dernière release publique](https://github.com/Skill2Cochon/Oracle/releases/tag/v1.9.0).
 
 > Une clé d'activation personnelle délivrée par l'équipe Sibylla est requise lors de l'installation.
 
-## Empreintes SHA-256 (v1.8.0)
+## Empreintes SHA-256 (v1.9.0)
 ``
-51aa07e1a9e141231d0c2a71670b1187b60e8e80c529ce39269119b894d42395  Oracle-Setup-1.8.0.exe   (45,68 Mo)
-e5db203101014ed8ebc08a027517034174de5d6250cb6f6e4f0307254ba976e1  Oracle-Payload-1.8.0.enc (42,20 Mo)
+3e0b2698d4f306ad52d02e37f1be4b9501a82733766d12daec780bc9d0c5c91e  Oracle-Setup-1.9.0.exe   (61,36 Mo)
+7bc44bcdb9556a18b8a2683e3a7428b2c04c33b2f0f240350a6632fb37a2c12c  Oracle-Payload-1.9.0.enc (57,88 Mo)
 ``
 
 ## Portails officiels

@@ -2,7 +2,19 @@
 
 Compagnon vocal et tableau de bord pour **Star Citizen**, à télémétrie **100 % locale**. Projet indépendant, ni approuvé ni supporté par Cloud Imperium Games.
 
-## Dernière version : **v1.4.0**
+## Dernière version : **v1.5.0**
+
+- **Nouvelle fenêtre** : le menu passe à gauche et le vaisseau en 3D prend la place centrale. Coque, hydrogène, Quantum, vitesse et hauteur se lisent d'un coup d'œil.
+- **Oracle toujours à portée** : la barre du bas (micro, question, Sally, R2, Muet) reste visible sur toutes les pages.
+- **Page Missions** : meilleure route, quêtes, notes et réassort sont réunis au même endroit.
+- **Mots plus simples** : « Jeu relié », « Montée », « Force G », « Navigation » remplacent les abréviations.
+- **Plus léger** : la fenêtre interroge Oracle environ trois fois moins souvent quand vous ne touchez à rien.
+- **Celui que vous appelez répond** : dites « Sally » ou « R2 » (« R2-D2 » marche aussi) et c'est cette voix qui prend la parole, avec ou sans ordre derrière.
+- **La voix ne change plus toute seule** : une phrase mal entendue, « dégage d'ici » ou l'enregistrement d'un réglage ne font plus basculer entre Sally, R2 et Muet. En R2, les alertes sonores sont celles de R2.
+- **« Alerte rouge »** : R2 prend la parole tout de suite. « Code vert » rend la voix d'avant.
+- **« Retire l'overlay » / « Remets l'overlay »** : statut, compteur FPS, quêtes et fenêtres détachées disparaissent, puis reviennent comme avant. « Overlay off / on » marche aussi. Les notifications restent.
+
+### Ajouté en v1.4.0
 
 - **Commander le vaisseau à la voix** : tous les ordres de vol en français et en anglais (« coupe les boucliers », « shields off »…). Oracle vérifie la réponse du jeu et joue un son de refus si l'ordre n'est pas accepté.
 - **Alertes protégées** : un réglage d'alerte ne change que si vous dites le mot « alerte ». Le passage automatique en R2 est coupé par défaut ; il se règle dans les options.
@@ -35,14 +47,14 @@ Compagnon vocal et tableau de bord pour **Star Citizen**, à télémétrie **100
 Les prix viennent d'UEX Corp, les missions et blueprints du Star Citizen Wiki. Votre télémétrie reste sur votre PC.
 
 ## Téléchargement
-Téléchargez `Oracle-Setup-1.4.0.exe` dans la [dernière release publique](https://github.com/Skill2Cochon/Oracle/releases/tag/v1.4.0).
+Téléchargez `Oracle-Setup-1.5.0.exe` dans la [dernière release publique](https://github.com/Skill2Cochon/Oracle/releases/tag/v1.5.0).
 
 > Une clé d'activation personnelle délivrée par l'équipe Sibylla est requise lors de l'installation.
 
-## Empreintes SHA-256 (v1.4.0)
+## Empreintes SHA-256 (v1.5.0)
 ``
-cbbc72d29ec32ef5ebbbd61e7efffeb0cb55e12042141bc5cff89ed9823abe6a  Oracle-Setup-1.4.0.exe   (32,19 Mo)
-d3c85b5d7599517a558bb9e75f0fdb1d8ab4c62425f3558a55f7c137438e36eb  Oracle-Payload-1.4.0.enc (28,71 Mo)
+26c7ea81ee46c9ba2444cff614aa4fcb66f820cd40ee2df5bd0dfe1339bdaa96  Oracle-Setup-1.5.0.exe   (32,20 Mo)
+baf942c53852602a5d8b8108a6fc84c3a70ac394f86352d7bca8fe46e748d6fd  Oracle-Payload-1.5.0.enc (28,73 Mo)
 ``
 
 ## Portails officiels

@@ -2,7 +2,15 @@
 
 Compagnon vocal et tableau de bord pour **Star Citizen**, à télémétrie **100 % locale**. Projet indépendant, ni approuvé ni supporté par Cloud Imperium Games.
 
-## Dernière version : **v1.3.0**
+## Dernière version : **v1.4.0**
+
+- **Commander le vaisseau à la voix** : tous les ordres de vol en français et en anglais (« coupe les boucliers », « shields off »…). Oracle vérifie la réponse du jeu et joue un son de refus si l'ordre n'est pas accepté.
+- **Alertes protégées** : un réglage d'alerte ne change que si vous dites le mot « alerte ». Le passage automatique en R2 est coupé par défaut ; il se règle dans les options.
+- **Vaisseau vivant** : l'hologramme file entre les étoiles en Quantum et toute la fenêtre rougit quand vous êtes touché.
+- **Terrain** : « où est la clinique la plus proche », « où faire le plein », « où miner du quantainium », « signature 4270 », « marque cet endroit », « où suis-je mort ».
+- **Minage et blueprints réels** : les valeurs inventées sont remplacées par les données publiques de Star Citizen Wiki. Tous vos contrats acceptés apparaissent dans les quêtes.
+
+### Ajouté en v1.3.0
 
 - **Sally et R2 inclus** : une installation neuve a tout de suite ses commandes vocales et tous leurs sons. Les installations sans profil sont réparées au démarrage ; un profil personnel n'est pas touché.
 - **Voix plus naturelle** : réponses courtes, chiffres arrondis, plus de coordonnées X/Y/Z lues à voix haute.
@@ -27,14 +35,14 @@ Compagnon vocal et tableau de bord pour **Star Citizen**, à télémétrie **100
 Les prix viennent d'UEX Corp, les missions et blueprints du Star Citizen Wiki. Votre télémétrie reste sur votre PC.
 
 ## Téléchargement
-Téléchargez `Oracle-Setup-1.3.0.exe` dans la [dernière release publique](https://github.com/Skill2Cochon/Oracle/releases/tag/v1.3.0).
+Téléchargez `Oracle-Setup-1.4.0.exe` dans la [dernière release publique](https://github.com/Skill2Cochon/Oracle/releases/tag/v1.4.0).
 
 > Une clé d'activation personnelle délivrée par l'équipe Sibylla est requise lors de l'installation.
 
-## Empreintes SHA-256 (v1.3.0)
+## Empreintes SHA-256 (v1.4.0)
 ``
-b153424eeb951123aed3bff42dd00a3012593cc2173fcba289ac293e7372a594  Oracle-Setup-1.3.0.exe   (32,09 Mo)
-3f15faaad5a60dec149f5f50e5765b2d590f33a024f9325bc85bd790cf659c8b  Oracle-Payload-1.3.0.enc (28,61 Mo)
+cbbc72d29ec32ef5ebbbd61e7efffeb0cb55e12042141bc5cff89ed9823abe6a  Oracle-Setup-1.4.0.exe   (32,19 Mo)
+d3c85b5d7599517a558bb9e75f0fdb1d8ab4c62425f3558a55f7c137438e36eb  Oracle-Payload-1.4.0.enc (28,71 Mo)
 ``
 
 ## Portails officiels

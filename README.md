@@ -2,7 +2,13 @@
 
 Compagnon vocal et tableau de bord pour **Star Citizen**, à télémétrie **100 % locale**. Projet indépendant, ni approuvé ni supporté par Cloud Imperium Games.
 
-## Dernière version : **v1.5.0**
+## Dernière version : **v1.6.0**
+
+- **Les emotes à la voix** : dites « emote », puis le geste : « emote danse », « emote applaudis », « emote salut militaire ». Les 34 emotes officielles du jeu sont là, en français et en anglais.
+- **Le mot « emote » est obligatoire** : « fais coucou » ou « salut militaire » tout seuls ne font plus de geste. Fini les gestes au milieu d'une conversation.
+- **Beaucoup de façons de le dire** : « emote danse », « emote danser », « fais l'emote danse »… La liste complète est dans [EMOTES.md](https://github.com/Skill2Cochon/Oracle/blob/main/EMOTES.md).
+
+### Ajouté en v1.5.0
 
 - **Nouvelle fenêtre** : le menu passe à gauche et le vaisseau en 3D prend la place centrale. Coque, hydrogène, Quantum, vitesse et hauteur se lisent d'un coup d'œil.
 - **Oracle toujours à portée** : la barre du bas (micro, question, Sally, R2, Muet) reste visible sur toutes les pages.
@@ -47,14 +53,14 @@ Compagnon vocal et tableau de bord pour **Star Citizen**, à télémétrie **100
 Les prix viennent d'UEX Corp, les missions et blueprints du Star Citizen Wiki. Votre télémétrie reste sur votre PC.
 
 ## Téléchargement
-Téléchargez `Oracle-Setup-1.5.0.exe` dans la [dernière release publique](https://github.com/Skill2Cochon/Oracle/releases/tag/v1.5.0).
+Téléchargez `Oracle-Setup-1.6.0.exe` dans la [dernière release publique](https://github.com/Skill2Cochon/Oracle/releases/tag/v1.6.0).
 
 > Une clé d'activation personnelle délivrée par l'équipe Sibylla est requise lors de l'installation.
 
-## Empreintes SHA-256 (v1.5.0)
+## Empreintes SHA-256 (v1.6.0)
 ``
-26c7ea81ee46c9ba2444cff614aa4fcb66f820cd40ee2df5bd0dfe1339bdaa96  Oracle-Setup-1.5.0.exe   (32,20 Mo)
-baf942c53852602a5d8b8108a6fc84c3a70ac394f86352d7bca8fe46e748d6fd  Oracle-Payload-1.5.0.enc (28,73 Mo)
+2d9af114390b482d8d00771a02658ce184c2648eef52af1d2803c002074d4747  Oracle-Setup-1.6.0.exe   (32,21 Mo)
+f69d7dca44a5a74a814c395c503226c4d63297bb142864508723736eb0efefc8  Oracle-Payload-1.6.0.enc (28,73 Mo)
 ``
 
 ## Portails officiels

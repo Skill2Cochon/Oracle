@@ -2,7 +2,14 @@
 
 Compagnon vocal et tableau de bord pour **Star Citizen**, à télémétrie **100 % locale**. Projet indépendant, ni approuvé ni supporté par Cloud Imperium Games.
 
-## Dernière version : **v1.10.3**
+## Dernière version : **v1.11.0**
+
+- **Augure répond à vos questions** : dites « parle-moi du Cutlass », « c'est quoi Pyro » ou « qui est Wikelo ». Dire son nom avant n'est plus obligatoire.
+- **149 vaisseaux et 68 autres sujets** : lunes, planètes, gangs, constructeurs, et des vaisseaux encore sur les plans.
+- **Des fiches dites par Augure lui-même** : 168 enregistrements. La vitesse et la soute sont lues par la voix de Windows, car elles changent avec le jeu.
+- **Une réponse honnête** : si le sujet n'a pas de fiche, Oracle vous le dit.
+
+### Ajouté en v1.10.3
 
 - **Le menu de gauche toujours entier** : la fenêtre ne descend plus sous sa hauteur, même sans aucun bloc, et sur toutes les pages.
 - **Un logo à la place des titres** : chaque bloc du Cockpit porte un petit logo sur son bord. Passez la souris dessus pour voir son nom et son explication, le détacher ou le masquer.
@@ -110,14 +117,14 @@ Compagnon vocal et tableau de bord pour **Star Citizen**, à télémétrie **100
 Les prix viennent d'UEX Corp, les missions et blueprints du Star Citizen Wiki. Votre télémétrie reste sur votre PC.
 
 ## Téléchargement
-Téléchargez `Oracle-Setup-1.10.3.exe` dans la [dernière release publique](https://github.com/Skill2Cochon/Oracle/releases/tag/v1.10.3).
+Téléchargez `Oracle-Setup-1.11.0.exe` dans la [dernière release publique](https://github.com/Skill2Cochon/Oracle/releases/tag/v1.11.0).
 
 > Une clé d'activation personnelle délivrée par l'équipe Sibylla est requise lors de l'installation.
 
-## Empreintes SHA-256 (v1.10.3)
+## Empreintes SHA-256 (v1.11.0)
 ``
-cc17849bd182aa4dc90e105f14729252bdba35e64591cb57fc91e6202b9993b7  Oracle-Setup-1.10.3.exe   (62,77 Mo)
-6287f39ab3cc7b85a0ee5182a9c29fbb312a9db3f34311c6a920edfe0ea5808f  Oracle-Payload-1.10.3.enc (59,30 Mo)
+a4d3920fc609d4141fbac23c514df1416e71ad30dfcfe20bb5cab9227e782560  Oracle-Setup-1.11.0.exe   (72,58 Mo)
+0d8d72a8b76e83ab6f0f7fb48f6bbc2056827331ff23d79e3e26707cb48cc434  Oracle-Payload-1.11.0.enc (69,10 Mo)
 ``
 
 ## Portails officiels

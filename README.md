@@ -2,7 +2,13 @@
 
 Compagnon vocal et tableau de bord pour **Star Citizen**, à télémétrie **100 % locale**. Projet indépendant, ni approuvé ni supporté par Cloud Imperium Games.
 
-## Dernière version : **v1.10.1**
+## Dernière version : **v1.10.2**
+
+- **Des blocs qui ne sautent plus** : dans le Cockpit, deux blocs ne se disputent plus la place quand la fenêtre est un peu trop basse.
+- **La place mieux partagée** : un bloc trop plein prend un peu de hauteur à un voisin presque vide, au lieu d'afficher une barre de défilement.
+- **Un Cockpit plus calme** : un texte qui change vite ne fait plus bouger les autres blocs.
+
+### Ajouté en v1.10.1
 
 - **Où vendre** dans Industrie › Trade : choisissez une station et une ressource, Oracle classe les acheteurs du meilleur prix au moins bon.
 - **Une seule image de fond à la fois** : l'ancien décor ne se voit plus à travers les étoiles.
@@ -98,14 +104,14 @@ Compagnon vocal et tableau de bord pour **Star Citizen**, à télémétrie **100
 Les prix viennent d'UEX Corp, les missions et blueprints du Star Citizen Wiki. Votre télémétrie reste sur votre PC.
 
 ## Téléchargement
-Téléchargez `Oracle-Setup-1.10.1.exe` dans la [dernière release publique](https://github.com/Skill2Cochon/Oracle/releases/tag/v1.10.1).
+Téléchargez `Oracle-Setup-1.10.2.exe` dans la [dernière release publique](https://github.com/Skill2Cochon/Oracle/releases/tag/v1.10.2).
 
 > Une clé d'activation personnelle délivrée par l'équipe Sibylla est requise lors de l'installation.
 
-## Empreintes SHA-256 (v1.10.1)
+## Empreintes SHA-256 (v1.10.2)
 ``
-9bb83776cd59274d29ae3a17cb4320261c9dcd43a698c87c3b6fec4913dd9c50  Oracle-Setup-1.10.1.exe   (62,77 Mo)
-e5cb9a7ac8bffa46308bca61f559ba9e81db75e98240609db01a082fb0da3272  Oracle-Payload-1.10.1.enc (59,29 Mo)
+c8ec6f00631df6fdba21414147a7a01e31da5964e048dff5d9b6c52485127297  Oracle-Setup-1.10.2.exe   (62,77 Mo)
+43ec2af5fde7bbaee035425c3a47dd770bd2cdcad2bdf2e4244b5706f641e90f  Oracle-Payload-1.10.2.enc (59,29 Mo)
 ``
 
 ## Portails officiels

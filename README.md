@@ -2,7 +2,16 @@
 
 Compagnon vocal et tableau de bord pour **Star Citizen**, à télémétrie **100 % locale**. Projet indépendant, ni approuvé ni supporté par Cloud Imperium Games.
 
-## Dernière version : **v1.12.0**
+## Dernière version : **v1.14.0**
+
+- **Tous les chiffres des vaisseaux** : taille, poids, soute, équipage, vitesse, armes, missiles, boucliers, coque, autonomie et attente d'assurance, pour 224 véhicules (75 de plus). Ils sont dans la page Wiki et viennent du Star Citizen Wiki (api.star-citizen.wiki), pour le jeu 5.0.0.
+- **Augure donne les chiffres lui-même** : « combien de missiles emporte le Gladius ? », « quelle est sa largeur ? », « combien pèse mon vaisseau ? ». Les nombres sont enregistrés avec sa voix, au même ton et à la même vitesse que le reste de la phrase.
+- **Vos leurres restants** : « combien de leurres il me reste ? » lit le compte en direct. Le jeu n'envoie pas celui des missiles : Augure le dit et rappelle la charge d'origine.
+- **Une page Wiki** : l'histoire du jeu, ses peuples, ses gangs, ses personnages, ses lieux et ses vaisseaux, avec une recherche. Chaque fiche mène à ses voisines, montre sa source, et « Écouter » la fait lire par la voix.
+- **61 nouveaux sujets** pour Augure, et 146 réponses de plus aux questions de suite : « raconte-moi son histoire », « qui sont ses ennemis ? », « quelles missions il donne ? ».
+- **Les missions qui se suivent** : ce qu'il faut finir avant, et ce que chaque mission ouvre ensuite. Le titre de votre mission suivie n'est jamais envoyé : la recherche part seulement quand vous touchez « Voir les missions liées ».
+
+### Ajouté en v1.12.0
 
 - **La conversation continue** : après « c'est quoi Pyro », demandez simplement « qui gère la sécurité sur place ? », « c'est dangereux ? », « où ça se trouve ? » ou « on y fait quoi ? ». Augure sait de quoi vous parlez.
 - **Changer de sujet** : « et Stanton ? » pose la même question sur Stanton.
@@ -126,14 +135,14 @@ Compagnon vocal et tableau de bord pour **Star Citizen**, à télémétrie **100
 Les prix viennent d'UEX Corp, les missions et blueprints du Star Citizen Wiki. Votre télémétrie reste sur votre PC.
 
 ## Téléchargement
-Téléchargez `Oracle-Setup-1.12.0.exe` dans la [dernière release publique](https://github.com/Skill2Cochon/Oracle/releases/tag/v1.12.0).
+Téléchargez `Oracle-Setup-1.14.0.exe` dans la [dernière release publique](https://github.com/Skill2Cochon/Oracle/releases/tag/v1.14.0).
 
 > Une clé d'activation personnelle délivrée par l'équipe Sibylla est requise lors de l'installation.
 
-## Empreintes SHA-256 (v1.12.0)
+## Empreintes SHA-256 (v1.14.0)
 ``
-977f5ac69a5060903d215eb0dc372e1822f14b30766eae49c3743b2247dbe3a8  Oracle-Setup-1.12.0.exe   (77,25 Mo)
-d7547ab20059bdff83c2a0e401fb89a93171a633019a9fdf9cb5fea30d5c78dd  Oracle-Payload-1.12.0.enc (73,77 Mo)
+aac960cf79c7fc4f5ec76bf34ae7679584d63d92855658414eebb4af0c9d1188  Oracle-Setup-1.14.0.exe   (99,78 Mo)
+0fa7e85249430e23bebc253880f867b49b42a08b4e5be3db74c641b8017f7ba5  Oracle-Payload-1.14.0.enc (96,31 Mo)
 ``
 
 ## Portails officiels

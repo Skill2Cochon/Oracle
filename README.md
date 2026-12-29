@@ -2,7 +2,14 @@
 
 Compagnon vocal et tableau de bord pour **Star Citizen**, à télémétrie **100 % locale**. Projet indépendant, ni approuvé ni supporté par Cloud Imperium Games.
 
-## Dernière version : **v1.14.0**
+## Dernière version : **v1.15.0**
+
+- **Une tournée pour vos livraisons** : dans Missions, « Par où commencer ? » donne l'ordre des arrêts, la durée de chaque trajet, ce qu'il faut charger et déposer, et prévoit plusieurs voyages si la soute est trop petite. Si un lieu manque, Oracle vous le demande.
+- **« Vous avez dit… ? »** : quand Augure entend mal un ordre, il pose une seule question au lieu de l'ignorer. Un ordre bien entendu part aussitôt, comme avant. La question ne vient jamais en micro ouvert.
+- **Wikelo dans Industrie** : 76 échanges, avec ce qu'il demande et ce qu'il donne. Visez ceux qui vous plaisent : Oracle additionne ce qu'il faut trouver, à cocher au fur et à mesure. Données du Star Citizen Wiki (api.star-citizen.wiki), pour le jeu 5.0.0.
+- **Fin de raffinage** : si le jeu l'écrit dans son journal, Oracle vous prévient et coche la commande que vous aviez notée.
+
+### Ajouté en v1.14.0
 
 - **Tous les chiffres des vaisseaux** : taille, poids, soute, équipage, vitesse, armes, missiles, boucliers, coque, autonomie et attente d'assurance, pour 224 véhicules (75 de plus). Ils sont dans la page Wiki et viennent du Star Citizen Wiki (api.star-citizen.wiki), pour le jeu 5.0.0.
 - **Augure donne les chiffres lui-même** : « combien de missiles emporte le Gladius ? », « quelle est sa largeur ? », « combien pèse mon vaisseau ? ». Les nombres sont enregistrés avec sa voix, au même ton et à la même vitesse que le reste de la phrase.
@@ -135,14 +142,14 @@ Compagnon vocal et tableau de bord pour **Star Citizen**, à télémétrie **100
 Les prix viennent d'UEX Corp, les missions et blueprints du Star Citizen Wiki. Votre télémétrie reste sur votre PC.
 
 ## Téléchargement
-Téléchargez `Oracle-Setup-1.14.0.exe` dans la [dernière release publique](https://github.com/Skill2Cochon/Oracle/releases/tag/v1.14.0).
+Téléchargez `Oracle-Setup-1.15.0.exe` dans la [dernière release publique](https://github.com/Skill2Cochon/Oracle/releases/tag/v1.15.0).
 
 > Une clé d'activation personnelle délivrée par l'équipe Sibylla est requise lors de l'installation.
 
-## Empreintes SHA-256 (v1.14.0)
+## Empreintes SHA-256 (v1.15.0)
 ``
-aac960cf79c7fc4f5ec76bf34ae7679584d63d92855658414eebb4af0c9d1188  Oracle-Setup-1.14.0.exe   (99,78 Mo)
-0fa7e85249430e23bebc253880f867b49b42a08b4e5be3db74c641b8017f7ba5  Oracle-Payload-1.14.0.enc (96,31 Mo)
+275680368f0f99f9ed993f3eca5dfcb48da737009d3f688e2ffd067ffa336a22  Oracle-Setup-1.15.0.exe   (99,98 Mo)
+0fde62d24d58388354ba96ad1e3da5a7bb72510fdeb4ad8d12f3a0ebade8ccee  Oracle-Payload-1.15.0.enc (96,50 Mo)
 ``
 
 ## Portails officiels

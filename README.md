@@ -2,7 +2,16 @@
 
 Compagnon vocal et tableau de bord pour **Star Citizen**, à télémétrie **100 % locale**. Projet indépendant, ni approuvé ni supporté par Cloud Imperium Games.
 
-## Dernière version : **v1.11.0**
+## Dernière version : **v1.12.0**
+
+- **La conversation continue** : après « c'est quoi Pyro », demandez simplement « qui gère la sécurité sur place ? », « c'est dangereux ? », « où ça se trouve ? » ou « on y fait quoi ? ». Augure sait de quoi vous parlez.
+- **Changer de sujet** : « et Stanton ? » pose la même question sur Stanton.
+- **Les vaisseaux aussi** : après « parle-moi du Cutlass », dites « qui le fabrique ? », « combien de personnes ? » ou « où l'acheter ? ». Augure dit lui-même le constructeur et l'équipage.
+- **Trois minutes de mémoire** : chaque question les relance. Ensuite, Oracle vous demande de quoi vous parlez.
+- **112 réponses dites par Augure**. S'il ne sait pas, il le dit.
+- **Les nouveautés dans Oracle** : après chaque mise à jour, une petite fenêtre montre une seule fois ce qui a changé, avec des exemples de questions à toucher. Pour la revoir : Réglages, puis Système et mises à jour. Cette première fois, elle présente tout ce qu'Oracle sait faire, les 39 versions et ce qui a été retiré.
+
+### Ajouté en v1.11.0
 
 - **Augure répond à vos questions** : dites « parle-moi du Cutlass », « c'est quoi Pyro » ou « qui est Wikelo ». Dire son nom avant n'est plus obligatoire.
 - **149 vaisseaux et 68 autres sujets** : lunes, planètes, gangs, constructeurs, et des vaisseaux encore sur les plans.
@@ -117,14 +126,14 @@ Compagnon vocal et tableau de bord pour **Star Citizen**, à télémétrie **100
 Les prix viennent d'UEX Corp, les missions et blueprints du Star Citizen Wiki. Votre télémétrie reste sur votre PC.
 
 ## Téléchargement
-Téléchargez `Oracle-Setup-1.11.0.exe` dans la [dernière release publique](https://github.com/Skill2Cochon/Oracle/releases/tag/v1.11.0).
+Téléchargez `Oracle-Setup-1.12.0.exe` dans la [dernière release publique](https://github.com/Skill2Cochon/Oracle/releases/tag/v1.12.0).
 
 > Une clé d'activation personnelle délivrée par l'équipe Sibylla est requise lors de l'installation.
 
-## Empreintes SHA-256 (v1.11.0)
+## Empreintes SHA-256 (v1.12.0)
 ``
-a4d3920fc609d4141fbac23c514df1416e71ad30dfcfe20bb5cab9227e782560  Oracle-Setup-1.11.0.exe   (72,58 Mo)
-0d8d72a8b76e83ab6f0f7fb48f6bbc2056827331ff23d79e3e26707cb48cc434  Oracle-Payload-1.11.0.enc (69,10 Mo)
+977f5ac69a5060903d215eb0dc372e1822f14b30766eae49c3743b2247dbe3a8  Oracle-Setup-1.12.0.exe   (77,25 Mo)
+d7547ab20059bdff83c2a0e401fb89a93171a633019a9fdf9cb5fea30d5c78dd  Oracle-Payload-1.12.0.enc (73,77 Mo)
 ``
 
 ## Portails officiels

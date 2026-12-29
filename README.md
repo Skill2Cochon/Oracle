@@ -2,7 +2,13 @@
 
 Compagnon vocal et tableau de bord pour **Star Citizen**, à télémétrie **100 % locale**. Projet indépendant, ni approuvé ni supporté par Cloud Imperium Games.
 
-## Dernière version : **v1.10.2**
+## Dernière version : **v1.10.3**
+
+- **Le menu de gauche toujours entier** : la fenêtre ne descend plus sous sa hauteur, même sans aucun bloc, et sur toutes les pages.
+- **Un logo à la place des titres** : chaque bloc du Cockpit porte un petit logo sur son bord. Passez la souris dessus pour voir son nom et son explication, le détacher ou le masquer.
+- **Plus de place** : vos blocs gardent leur disposition et se resserrent d'une ligne.
+
+### Ajouté en v1.10.2
 
 - **Des blocs qui ne sautent plus** : dans le Cockpit, deux blocs ne se disputent plus la place quand la fenêtre est un peu trop basse.
 - **La place mieux partagée** : un bloc trop plein prend un peu de hauteur à un voisin presque vide, au lieu d'afficher une barre de défilement.
@@ -104,14 +110,14 @@ Compagnon vocal et tableau de bord pour **Star Citizen**, à télémétrie **100
 Les prix viennent d'UEX Corp, les missions et blueprints du Star Citizen Wiki. Votre télémétrie reste sur votre PC.
 
 ## Téléchargement
-Téléchargez `Oracle-Setup-1.10.2.exe` dans la [dernière release publique](https://github.com/Skill2Cochon/Oracle/releases/tag/v1.10.2).
+Téléchargez `Oracle-Setup-1.10.3.exe` dans la [dernière release publique](https://github.com/Skill2Cochon/Oracle/releases/tag/v1.10.3).
 
 > Une clé d'activation personnelle délivrée par l'équipe Sibylla est requise lors de l'installation.
 
-## Empreintes SHA-256 (v1.10.2)
+## Empreintes SHA-256 (v1.10.3)
 ``
-c8ec6f00631df6fdba21414147a7a01e31da5964e048dff5d9b6c52485127297  Oracle-Setup-1.10.2.exe   (62,77 Mo)
-43ec2af5fde7bbaee035425c3a47dd770bd2cdcad2bdf2e4244b5706f641e90f  Oracle-Payload-1.10.2.enc (59,29 Mo)
+cc17849bd182aa4dc90e105f14729252bdba35e64591cb57fc91e6202b9993b7  Oracle-Setup-1.10.3.exe   (62,77 Mo)
+6287f39ab3cc7b85a0ee5182a9c29fbb312a9db3f34311c6a920edfe0ea5808f  Oracle-Payload-1.10.3.enc (59,30 Mo)
 ``
 
 ## Portails officiels

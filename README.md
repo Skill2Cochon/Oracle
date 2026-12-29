@@ -2,7 +2,15 @@
 
 Compagnon vocal et tableau de bord pour **Star Citizen**, à télémétrie **100 % locale**. Projet indépendant, ni approuvé ni supporté par Cloud Imperium Games.
 
-## Dernière version : **v1.9.0**
+## Dernière version : **v1.10.0**
+
+- **Le fond suit votre voyage** : posé ou à pied, vous voyez votre planète ou votre lune ; en vol ou en station, les étoiles. 30 images originales, faites pour Oracle.
+- **Un carnet de vol** : temps aux commandes, à pied et en chargement, heures par vaisseau, lieux, solde et derniers vols. Des boutons répondent à vos questions.
+- **Une note à chaque atterrissage**, de S (parfait) à D (brutal), selon la descente, la glissade et les rebonds.
+- **Vos données restent chez vous** : le carnet est gardé sur votre PC, jamais envoyé. Vous pouvez l'arrêter ou tout effacer.
+- **Des pages mieux rangées** : la route commerciale passe dans Industrie, vos livraisons dans Missions. Les miroirs de fenêtre et les amis sont dans les Réglages.
+
+### Ajouté en v1.9.0
 
 - **Un Cockpit en blocs** : déplacez, agrandissez ou détachez chaque bloc. Ils s'aimantent entre eux, et la fenêtre prend la taille de vos blocs.
 - **Les bons outils au bon moment** : minage, récupération, livraisons, ravitaillement, hangar exécutif et scanner apparaissent selon ce que vous faites. Vous pouvez aussi les choisir vous-même.
@@ -81,14 +89,14 @@ Compagnon vocal et tableau de bord pour **Star Citizen**, à télémétrie **100
 Les prix viennent d'UEX Corp, les missions et blueprints du Star Citizen Wiki. Votre télémétrie reste sur votre PC.
 
 ## Téléchargement
-Téléchargez `Oracle-Setup-1.9.0.exe` dans la [dernière release publique](https://github.com/Skill2Cochon/Oracle/releases/tag/v1.9.0).
+Téléchargez `Oracle-Setup-1.10.0.exe` dans la [dernière release publique](https://github.com/Skill2Cochon/Oracle/releases/tag/v1.10.0).
 
 > Une clé d'activation personnelle délivrée par l'équipe Sibylla est requise lors de l'installation.
 
-## Empreintes SHA-256 (v1.9.0)
+## Empreintes SHA-256 (v1.10.0)
 ``
-3e0b2698d4f306ad52d02e37f1be4b9501a82733766d12daec780bc9d0c5c91e  Oracle-Setup-1.9.0.exe   (61,36 Mo)
-7bc44bcdb9556a18b8a2683e3a7428b2c04c33b2f0f240350a6632fb37a2c12c  Oracle-Payload-1.9.0.enc (57,88 Mo)
+0094afa4dfffbd284aba34c864de2d9807785e048a4bb5944731a92f6c4451b4  Oracle-Setup-1.10.0.exe   (62,76 Mo)
+a7bcc502a111ce64f664aee8e96046556ff5cc19a86e8369a056c04a40f11679  Oracle-Payload-1.10.0.enc (59,28 Mo)
 ``
 
 ## Portails officiels
